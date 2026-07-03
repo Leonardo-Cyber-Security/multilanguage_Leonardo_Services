@@ -118,7 +118,6 @@ Volume Snapshot Creation
             ↓
 Application Unquiesce (Read-Write)
 ```
-
 These scripts temporarily place the application in a read-only state during snapshot creation and automatically restore normal operations once the backup process has been completed.
 
 The Veeam platform supports the configuration and execution of these pre/post-backup scripts on a per-application basis, ensuring consistent and reliable backup operations for business-critical workloads.

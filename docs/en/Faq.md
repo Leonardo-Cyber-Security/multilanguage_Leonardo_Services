@@ -182,50 +182,50 @@ In the Service Management dashboard.
 
 ## 14. Certifications
 
-**14.1. What certifications does Leonardo have for its services?**
+**14.1. What certifications does Leonardo have for its services?**  
 You can consult all the certifications in the dedicated section [Certifications](Certifications.md)
 
-**14.2. What does the ISO/IEC 20000 certification mean for customers?**
+**14.2. What does the ISO/IEC 20000 certification mean for customers?**  
 This certification ensures that Leonardo’s IT Service Management processes follow strict international quality standards—providing higher reliability, structured support processes, and strong governance over delivered cloud services.
 
-**14.3. Does Leonardo hold certifications related to information security?**
+**14.3. Does Leonardo hold certifications related to information security?**  
 Yes. Leonardo invests heavily in information security and aligns its practices with global standards. The Cyber & Security division continuously monitors systems and ensures compliance with internationally recognized frameworks.
 
-**14.4. Does Leonardo have its own CERT?**
+**14.4. Does Leonardo have its own CERT?**  
 Yes. Leonardo operates the **LDO-CERT** (Leonardo Cyber Defence), which functions as both a Security Operation Center (SOC) and a Cyber Emergency Readiness Team, offering threat monitoring, detection, and incident response services.
 
-**14.5. How does Leonardo ensure quality and regulatory compliance in Cyber & Security activities?**
+**14.5. How does Leonardo ensure quality and regulatory compliance in Cyber & Security activities?**  
 Leonardo implements strict governance policies, risk assessments, continuous audits, and monitoring of critical security processes. Certifications and the presence of an internal CERT reinforce Leonardo’s ability to deliver proactive cybersecurity.
 
-**14.6 Is Leonardo compliant with national or international regulatory requirements?**
+**14.6 Is Leonardo compliant with national or international regulatory requirements?**  
 Yes. Through Leonardo’s certifications and robust security frameworks, the platform is aligned with key international standards and is designed for regulated sectors such as defense, public administration, and critical infrastructures.
 
 ## 15. Cyber Security specification
 
-**15.1 What security measures does Leonardo Cloud Everywhere offer?**
+**15.1 What security measures does Leonardo Cloud Everywhere offer?**  
 You can consult the complete list here [Cyber Security specifications](Security.md).
 
-**15.2 Does Leonardo supports a Zero Trust security model?**
+**15.2 Does Leonardo supports a Zero Trust security model?**  
 Yes. Leonardo is strengthening its cyber portfolio toward a **Zero Trust** architecture, where access is continuously validated, regardless of the user’s position inside or outside the network.
 
-**15.3. How does Leonardo manage cybersecurity emergencies?**
+**15.3. How does Leonardo manage cybersecurity emergencies?**  
 Leonardo’s **LDO-CERT** performs:
 - Incident classification and response  
 - Digital forensics  
 - Threat analysis  
 - Operational readiness for critical cyber events  
 
-**15.4. Does Leonardo provide Cyber Resilience services?**
+**15.4. Does Leonardo provide Cyber Resilience services?**  
 Yes. Leonardo provides a comprehensive Cyber Resilience model that includes risk identification, assessment, response, and continuous monitoring to ensure service continuity even during cyberattacks.
 
- **15.5. Are the data stored on Leonardo protected and “sovereign”?**
+ **15.5. Are the data stored on Leonardo protected and “sovereign”?**  
 Yes:
 - Data is encrypted, and encryption keys can be customer-managed.  
 - Geo-distributed storage enhances sovereignty and reduces single-point risk.  
 - Security policies include continuous reviews and alignment with global standards.
 
-**15.6 Does Leonardo collaborate with partners to enhance cloud security?**
+**15.6 Does Leonardo collaborate with partners to enhance cloud security?**  
 Yes. The collaboration guarantees national data residency and compliance with rigorous European security standards.
 
-**15.7 What international security standards does Leonardo follow?**
+**15.7 What international security standards does Leonardo follow?**  
 Leonardo follows industry best practices and global standards (including ISO frameworks), adopting modern governance, risk management, and compliance methodologies suitable for the current cybersecurity landscape.

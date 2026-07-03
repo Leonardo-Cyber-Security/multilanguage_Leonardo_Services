@@ -45,11 +45,10 @@ This autonomous ecosystem reduces dependency on foreign-sourced software updates
 
 The following table lists the services included in the *Hybrid* category.
 
-| FAMILY  | LIST OF SERVICES                                                                                                    |
-| ------- | ------------------------------------------------------------------------------------------------------------------- |
-| Hybrid | [Edge Location - Pool Small (Confidential)](#edge)|
-| Hybrid | [Bulk Data Transfer](#bulk)|
-<figcaption>List of families and related Hybrid services</figcaption>
+| FAMILY | SERVICES |
+|----------|----------|
+| *Hybrid* | • [Edge Location - Pool Small (Confidential](#edge)<br>• [Bulk Data Transfer](#bulk)<br> |       
+<figcaption>ist of families and related Hybrid services</figcaption>
 
 <a id="edge"></a>
 
@@ -69,30 +68,35 @@ The service is sized in host unit. A single unit is composed by 3 Hosts, with th
 
 The main functional capabilities of the service are:
 
-- *Application Hosting* → execution of container-based or virtual machine–based applications. Support for real-time workloads, IoT scenarios, and local data processing. Automated provisioning of application environments via CMP orchestration.
-- *Multi-tenant resource management* → logical segmentation of resources for tenants or business units. Quota-based allocation of CPU, memory, storage, and network resources. Role-based access and differentiated permissions.
-- *Automation & orchestration* → automated provisioning of VMs, containers, and PaaS components. Standardized deployment workflows. Full lifecycle management of workloads (creation, update, decommissioning).
-- *Governance & security* → integration with Identity & Access Management (IAM) systems. Enforcement of compliance and security policies. Centralized logging, audit trail capabilities, and continuous monitoring
--  *High availability & resilience* → Proxmox high-availability clustering with automated failover. Fault isolation and hardware resilience. Integrated backup and restore capabilities.
+| PLATFORM CAPABILITY | DESCRIPTION |
+|----------|----------|
+| *Application Hosting* | • Execution of container-based and virtual machine–based applications.<br>• Support for real-time workloads, IoT scenarios, and local data processing.<br>• Automated provisioning of application environments through CMP orchestration. |
+| *Multi-tenant Resource Management* | • Logical segmentation of resources across tenants and business units.<br>• Quota-based allocation of CPU, memory, storage, and network resources.<br>• Role-based access control with differentiated permissions. |
+| *Automation & Orchestration* | • Automated provisioning of virtual machines, containers, and PaaS components.<br>• Standardized deployment workflows.<br>• End-to-end lifecycle management, including creation, updates, and decommissioning of workloads. |
+| *Governance & Security* | • Integration with Identity & Access Management (IAM) systems.<br>• Enforcement of security and compliance policies.<br>• Centralized logging, audit trails, and continuous monitoring. |
+| *High Availability & Resilience* | • Proxmox high-availability clustering with automated failover.<br>• Fault isolation and infrastructure resilience.<br>• Integrated backup and restore capabilities. |
 
 The Architectural components are: 
 
-- *Edge Compute Layer (Proxmox VE)* → KVM hypervisor and LXC container virtualization. Proxmox clusters with distributed resource management. Local or distributed storage (Ceph, ZFS, or shared storage systems). Virtual networking using bridges, VLANs, and SDN capabilities
-- *Secure Cloud Management Platform (SCMP)* → Central orchestration system managing all edge locations. Self-service portal for tenants and administrators. Policy engine for governance, permissions, and compliance enforcement. Monitoring, metering, and alerting functionalities. PIs for integration with external systems (CI/CD, ITSM, ERP)
--* Networking & connectivity* → secure connectivity between edge locations and datacenters (VPN, SD-WAN, MPLS). Network segmentation via virtualization technologies. Support for public and private addressing of workloads
-- *Integration with enterprise systems* → integration with corporate authentication systems (LDAP, AD, SSO). Optional integration with Kubernetes for container-native workloads. Interoperability with public cloud platforms as part of a hybrid cloud model.
+| ARCHITECTURAL COMPONENT | DESCRIPTION |
+|----------|----------|
+| *Edge Compute Layer (Proxmox VE)* | • KVM hypervisor and LXC container virtualization.<br>• Proxmox clusters with distributed resource management.<br>• Local or distributed storage through Ceph, ZFS, or shared storage systems.<br>• Virtual networking based on bridges, VLANs, and SDN capabilities. |
+| *Secure Cloud Management Platform (SCMP)* | • Central orchestration system for managing distributed edge locations.<br>• Self-service portal for tenants and administrators.<br>• Policy engine for governance, permissions, and compliance enforcement.<br>• Monitoring, metering, and alerting capabilities.<br>• APIs for integration with external systems such as CI/CD, ITSM, and ERP platforms. |
+| *Networking & Connectivity* | • Secure connectivity between edge locations and datacenters through VPN, SD-WAN, or MPLS.<br>• Network segmentation through virtualization technologies.<br>• Support for public and private workload addressing. |
+| *Integration with Enterprise Systems* | • Integration with corporate authentication systems such as LDAP, Active Directory, and SSO.<br>• Optional integration with Kubernetes for container-native workloads.<br>• Interoperability with public cloud platforms as part of a hybrid cloud model. |
 
-Below are the technical and infrastructural requirements of cloud physical appliances
-that have been taken into consideration for the design of the technological solution for the services:
+Below are the technical and infrastructural requirements of cloud physical appliances that have been taken into consideration for the design of the technological solution for the services:
 
-- *Size and layout* → the data center must have sufficient space to accommodate the necessary racks, with standard sizes (42U, 45U, or 48U) and configurations that allow easy access for maintenance and component management.
-- *Cabling* → an organized and optimized cabling system is essential, with cables labeled and routed to minimize interference and facilitate technical interventions.
-- *Ventilation and cooling* → racks must be located in spaces with adequate ventilation and cooling systems to prevent overheating and keep electronic components at optimal operating temperatures.
-- *Physical security* → rack spaces must be protected from unauthorized access with physical security systems such as locks, biometric access controls, and continuous video surveillance.
-- *Power capacity* → the data center must have adequate power to support expected workloads. This includes assessing the power required for each rack and planning the total capacity required.
-- *Redundant power supply* → to ensure business continuity, it is necessary to provide redundant power systems such as uninterruptible power supplies (UPS) and emergency generators that can intervene in the event of a primary power outage.
-- *Power management* → implement tools and technologies to monitor and manage energy consumption, optimizing resource use and reducing operating costs.
-- *Energy efficiency* → use energy-efficient equipment and infrastructure to minimize consumption and environmental impact, adhering to best practices for data center energy management.
+| DATACENTER REQUIREMENT | DESCRIPTION |
+|----------|----------|
+| *Size & Layout* | • Adequate space to accommodate the required racks.<br>• Support for standard rack sizes (42U, 45U, or 48U).<br>• Layout designed to ensure easy access for maintenance and component management. |
+| *Cabling Infrastructure* | • Structured and organized cabling system.<br>• Clearly labeled and properly routed cables.<br>• Optimized layout to minimize interference and simplify maintenance activities. |
+| *Ventilation & Cooling* | • Appropriate ventilation and cooling systems to maintain optimal operating temperatures.<br>• Rack placement designed to prevent overheating and ensure reliable operation of IT equipment. |
+| *Physical Security* | • Protection against unauthorized physical access.<br>• Security measures such as rack locks, biometric access controls, and continuous video surveillance. |
+| *Power Capacity* | • Electrical infrastructure sized to support expected workloads.<br>• Power planning based on per-rack and overall datacenter capacity requirements. |
+| *Redundant Power Supply* | • High-availability power infrastructure through UPS systems and emergency generators.<br>• Business continuity ensured in the event of primary power failures. |
+| *Power Management* | • Monitoring and management of energy consumption.<br>• Optimization of power utilization to improve operational efficiency and reduce costs. |
+| *Energy Efficiency* | • Adoption of energy-efficient equipment and infrastructure.<br>• Alignment with datacenter energy management best practices to reduce environmental impact. |
 
 [![Rack energy power output](assets/images/extract/media/energy.png)](assets/images/extract/media/energy.png)
 
@@ -100,14 +104,16 @@ that have been taken into consideration for the design of the technological solu
 
 The service offers the following advantages:
 
-- *Reduced latency* → processing occurs closer to the data source, improving performance for IoT, analytics, and real-time applications.
-- *Operational continuity* → edge sites remain functional even in the event of connectivity loss to the central datacenter.
-- *Local data compliance* → data remains within specific geographic boundaries, enabling regulatory adherence.
-- *Accelerated innovation* → new services can be deployed rapidly across multiple sites using centralized orchestration.
-- *Unified management* → a single platform controls all edge and cloud resources. Lower operational costs through automation of provisioning and routine maintenance.
-- *Modular scalability* → the edge infrastructure can be expanded quickly with new nodes. Enhanced security through consistent policies and centralized logging.
-- *Architectural flexibility* → support for VM-based, containerized, and mixed workloads.
-- *Operational efficiency* → standardized processes for deployment, updates, and governance.
+| ADVANTAGES | DESCRIPTION |
+|----------|----------|
+| *Reduced Latency* | • Processing takes place closer to the data source.<br>• Improved performance for IoT, analytics, and real-time applications. |
+| *Operational Continuity* | • Edge sites remain operational even during connectivity disruptions with the central datacenter.<br>• Increased service availability and business continuity. |
+| *Local Data Compliance* | • Data remains within defined geographic boundaries.<br>• Facilitates compliance with regulatory and data sovereignty requirements. |
+| *Accelerated Innovation* | • Rapid deployment of new services across multiple edge locations.<br>• Centralized orchestration enables faster rollout and reduced time-to-market. |
+| *Unified Management* | • Single platform for managing edge and cloud resources.<br>• Automation of provisioning and routine operations reduces operational costs. |
+| *Modular Scalability* | • Fast expansion of the infrastructure through the addition of new edge nodes.<br>• Consistent security policies and centralized logging across all locations. |
+| *Architectural Flexibility* | • Support for virtual machine–based, containerized, and hybrid workloads.<br>• Flexible deployment model to accommodate diverse application requirements. |
+| *Operational Efficiency* | • Standardized processes for deployment, lifecycle management, and governance.<br>• Simplified operations and improved consistency across distributed environments. |
 
 <a id="bulk"></a>
 
@@ -120,26 +126,32 @@ The service is designed as a full-lifecycle, enterprise-grade data transfer mech
 
 #### Features and Advantages
 
-Key Features:
+The main features of the service are:
 
-- *Specialized high-capacity storage appliances* → the service uses purpose-built storage hardware (SSDs or hybrid drives), selected through a vetted supply chain of certified manufacturers and distributors.
-- *Secure hardware supply chain and lifecycle* → fincludes careful sourcing of raw materials, assembly under quality control, firmware & security module integration, and tamper-proof packaging and chain-of-custody during transport.
-- *Flexible and modular software architecture* → the service relies on a modular software stack — including device firmware, secure-boot and attestation mechanisms, transfer orchestration engines, encryption key management, and centralized portals for device tracking, logging, and auditing.
-- *Compliance-oriented licensing and transparency* → score components use open-source libraries under permissive licences (e.g. Apache 2.0, MIT) to enable auditability and adaptability; proprietary modules (encryption, attestation, logistics orchestration) are made available under NDA or escrow to satisfy compliance and due-diligence requirements.
-- *Autonomous security patch management within EU* → security patches for critical components are developed, tested, and deployed by a European-based security engineering team — avoiding dependencies on non-EU vendors — to align with data sovereignty and regulatory demands.
+| FEATURE | DESCRIPTION |
+|----------|----------|
+| *Specialized High-Capacity Storage Appliances* | • Purpose-built storage hardware based on SSD or hybrid drive technologies.<br>• Components sourced through a vetted supply chain of certified manufacturers and distributors.<br>• Optimized for secure, high-capacity data transfer and storage. |
+| *Secure Hardware Supply Chain & Lifecycle* | • Controlled sourcing of raw materials and hardware components.<br>• Quality-controlled assembly with firmware and security module integration.<br>• Tamper-proof packaging and secure chain-of-custody throughout transportation and delivery. |
+| *Flexible & Modular Software Architecture* | • Modular software stack including device firmware, secure boot, and attestation mechanisms.<br>• Transfer orchestration engines and encryption key management services.<br>• Centralized portals for device tracking, logging, monitoring, and auditing. |
+| *Compliance-Oriented Licensing & Transparency* | • Core components leverage open-source libraries under permissive licenses (e.g., Apache 2.0, MIT).<br>• Proprietary modules for encryption, attestation, and logistics orchestration are available under NDA or escrow agreements.<br>• Supports auditability, compliance verification, and due diligence processes. |
+| *Autonomous EU-Based Security Patch Management* | • Security patches are developed, validated, and deployed by a European-based security engineering team.<br>• Eliminates dependency on non-EU vendors for critical security updates.<br>• Supports data sovereignty and compliance with European regulatory requirements. |
 
-Main Components:
+The main component capabilities of the service are:
 
-- *Storage Hardware Appliances* → high-capacity storage devices (SSD/hybrid) procured via a certified global supply chain, assembled and tested before deployment.
-- *Firmware & Security Modules* → each appliance is provisioned with firmware and security layers (secure-boot, attestation, encryption key injection) according to customer-specific policies.
-- *Transfer Orchestration Engine + Management Portal* → a centralized system that manages data transfer workflows, tracks devices, handles logging/audit, and exposes interfaces for provisioning and status monitoring.
-- *Compliance & Governance Subsystems* → licensing and audit tools, security-patching infrastructure, and governance frameworks that ensure transparency, adaptability, and regulatory compliance (e.g. GDPR, security standards). 
-- *Logistics & Delivery Chain* → a controlled logistics process for transporting physical storage appliances — including tamper-proof packaging, chain-of-custody protocols, and real-time tracking until delivery at client site.
+| COMPONENT | DESCRIPTION |
+|----------|----------|
+| *Storage Hardware Appliances* | • High-capacity SSD and hybrid storage devices.<br>• Procured through a certified global supply chain.<br>• Assembled, validated, and tested prior to deployment. |
+| *Firmware & Security Modules* | • Firmware provisioning tailored to customer-specific requirements.<br>• Integrated security mechanisms including Secure Boot, device attestation, and encryption key injection.<br>• Ensures trusted device initialization and secure operation. |
+| *Transfer Orchestration Engine & Management Portal* | • Centralized platform for orchestrating data transfer workflows.<br>• Device tracking, status monitoring, logging, and audit capabilities.<br>• Management interfaces for provisioning and operational control. |
+| *Compliance & Governance Subsystems* | • Licensing, auditing, and governance capabilities.<br>• Security patch management infrastructure.<br>• Compliance with regulatory and security frameworks such as GDPR and industry standards. |
+| *Logistics & Delivery Chain* | • Secure logistics process for transporting physical storage appliances.<br>• Tamper-proof packaging and chain-of-custody procedures.<br>• End-to-end shipment tracking until delivery at the customer site. |
 
-Key Advantages:
+The service offers the following advantages:
 
-- *Enterprise-grade reliability and trustworthiness* → through a rigorously controlled supply-chain and full auditability, customers get a secure, traceable and compliant channel for massive data transfer.
-- *Avoidance of vendor lock-in and maximum transparency* → using a hybrid of open-source and audited proprietary modules makes the solution adaptable, auditable, and not tied to a single closed platform vendor.
-- *Regulatory & compliance readiness* → the EU-based security patch lifecycle and compliance-oriented architecture enable easier adherence to data-protection laws and industry standards.
-- *Scalability and flexibility* → the modular architecture and hardware supply-chain approach allow for scaling capacity and adapting the solution to different business needs and volumes, even very large ones.
-- *Reduced operational burden for clients* → clients don’t need to manage hardware sourcing, logistics,secure transport, firmware/security provisioning.
+| ADVANTAGES | DESCRIPTION |
+|----------|----------|
+| *Enterprise-Grade Reliability & Trustworthiness* | • Secure and traceable data transfer enabled by a rigorously controlled supply chain.<br>• End-to-end auditability ensures high levels of trust, compliance, and operational reliability. |
+| *Vendor Independence & Transparency* | • Hybrid approach combining open-source and audited proprietary components.<br>• Reduces vendor lock-in while improving auditability, flexibility, and long-term adaptability. |
+| *Regulatory & Compliance Readiness* | • EU-based security patch lifecycle aligned with data sovereignty requirements.<br>• Architecture designed to simplify compliance with GDPR and industry security standards. |
+| *Scalability & Flexibility* | • Modular architecture supports incremental capacity expansion.<br>• Easily adapts to different workloads, business requirements, and large-scale data transfer scenarios. |
+| *Reduced Operational Burden* | • Hardware sourcing, secure logistics, firmware provisioning, and security configuration are fully managed by the service.<br>• Allows customers to focus on business operations rather than infrastructure management. |

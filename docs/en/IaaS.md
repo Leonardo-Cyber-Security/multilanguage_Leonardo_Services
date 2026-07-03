@@ -4,7 +4,7 @@
 
 ### Internal Cloud Network
 
-Our cloud platform integrates a Software-Defined Networking (SDN) solution that allows customers to design and manage virtual networks directly from the management console.  
+Our Cloud Platform integrates a Software-Defined Networking (SDN) solution that allows customers to design and manage virtual networks directly from the management console.  
 Clients can define complex topologies, segment traffic, and configure IP addressing without interacting with physical infrastructure.
 
 | FEATURE | DESCRIPTION |
@@ -23,12 +23,13 @@ A customer can:
 3.	Define internal routing rules between subnets.
 4.	Add a VLAN to separate test traffic from production traffic.
 
-Benefits:
+| BENEFITS | DESCRIPTION |
+|----------|----------|
+| *Self-Service* | • Complete lifecycle management through a centralized self-service console.<br>• No manual intervention required for standard operations. |
+| *Flexibility* | • Customizable configurations tailored to the specific requirements of each project.<br>• Supports diverse deployment scenarios and operational needs. |
+| *Compatibility* | • Native support for both IPv4 and IPv6 networking.<br>• Ensures interoperability with modern and legacy network environments. |
+| *Integrated Security* | • Built-in security capabilities to protect infrastructure and workloads.<br>• Supports secure-by-design deployments through integrated security controls. |
 
-- Self-Service: Everything managed from the console, no manual intervention.
-- Flexibility: Custom configurations for each project.
-- Compatibility: Full IPv4/IPv6 support.
-- Integrated Security
 
 ## List of Services
 
@@ -42,6 +43,7 @@ The following table lists the services included in the *Infrastructure as a Serv
 ## Compute Family
 
 Below is the list of services belonging to the Compute family:
+
 | SERVICE | AVAILABLE SIZES |
 |----------|----------|
 | [Confidential Private IaaS](#pool-confidential-services) | Pool Small (Confidential)<br>Pool Medium (Confidential)<br>Pool Large (Confidential)<br>Pool X-Large (Confidential) |
@@ -58,7 +60,9 @@ Below is the list of services belonging to the Compute family:
 #### Services Description
 
 These services, deveoloped by Leonardo, enable the provision of Private virtual computing environments (IaaS), i.e., on a pool of physical resources, dedicated and isolated for each individual customer, based on the use of bare metal computing instances.  
+
 Data from physical resources is encrypted and kept secure throughout all phases of use (at rest, in transit, and in use), leveraging the Confidential Computing paradigm.  
+
 The Private IaaS (Confidential) services are based on the use of the Proxmox virtualizer, which allows the provision of IaaS services with confidential computing capabilities.  
 Depending on the pool of computing resources required for each individual Organization, the most suitable service from the four available types can be selected:
 
@@ -72,8 +76,10 @@ Depending on the pool of computing resources required for each individual Organi
 
 #### Features and Advantages
 
-Private Cloud resources are dedicated exclusively to each customer.  
+Private Cloud resources are dedicated exclusively to each customer. 
+
 The services use secure enclaves based on Trusted Execution Environments (TEEs) based on Confidential Hardware, which offer an advanced level of security for data in use, protecting it during processing.  
+
 They support advanced encryption of data at rest, in transit, and in use.  
 They use advanced remote attestation systems to verify the correctness of the TEE environment, isolating virtual machine memory from the host operating system and other malicious guests.
 
@@ -100,7 +106,9 @@ The services offer the following advantages:
 
 These services, deveoloped by Leonardo, enable organizations or individuals to deploy and manage Virtual Machines (VMs) without the need to maintain their own physical servers. 
 They provide users with virtualized computing resources—such as CPU, memory, storage, and networking—hosted on a managed and shared physical infrastructure.  
+
 The services are implemented using the Proxmox virtualizer, with a customized version offering Confidential Computing capabilities. Each user operates in a logically isolated environment, sharing the underlying hardware with other tenants. Data from physical resources is encrypted and kept secure during all phases of use (at rest, in transit, and in use), leveraging the Confidential Computing paradigm.  
+
 Depending on the resource pool required by each individual organization, the most suitable service can be selected from the four available types:
 
 | Type        | Contained Elements |
@@ -117,33 +125,36 @@ The services offer the following features:
 
 | FEATURE | DESCRIPTION |
 |----------|----------|
-| **High Availability (HA)** | Automatic VM failover in the event of a node failure when High Availability (HA) is enabled, ensuring service continuity and minimizing downtime. |
-| **Backups** | Scheduled full or incremental backups through integration with Proxmox Backup Server, enabling reliable data protection and recovery. |
-| **Templates** | Predefined operating system images (e.g., Ubuntu, Debian, CentOS, Windows Server) for rapid and standardized virtual machine deployment. |
-| **User Access** | Secure access through a web-based management interface and integrated console technologies (noVNC/SPICE). |
-| **Monitoring** | Real-time monitoring of performance metrics and resource utilization across virtual machines and infrastructure components. |
-| **Security and Isolation** | Tenant isolation through VLAN-based network segmentation and hypervisor-level separation mechanisms. |
-| **Access Control** | Role-Based Access Control (RBAC) to manage permissions and enforce least-privilege access policies. |
-| **Data Protection** | Encrypted storage backends and secure backup transfer protocols to protect data at rest and in transit. |
-| **Audit Logging** | Comprehensive logging of user and system activities to support compliance, auditing, and troubleshooting requirements. |
-| **Provisioning** | Fully automated provisioning and lifecycle management through APIs or the web management interface. |
+| *High Availability (HA)* | Automatic VM failover in the event of a node failure when High Availability (HA) is enabled, ensuring service continuity and minimizing downtime. |
+| *Backups* | Scheduled full or incremental backups through integration with Proxmox Backup Server, enabling reliable data protection and recovery. |
+| *Templates* | Predefined operating system images (e.g., Ubuntu, Debian, CentOS, Windows Server) for rapid and standardized virtual machine deployment. |
+| *User Access* | Secure access through a web-based management interface and integrated console technologies (noVNC/SPICE). |
+| *Monitoring* | Real-time monitoring of performance metrics and resource utilization across virtual machines and infrastructure components. |
+| *Security and Isolation* | Tenant isolation through VLAN-based network segmentation and hypervisor-level separation mechanisms. |
+| *Access Control* | Role-Based Access Control (RBAC) to manage permissions and enforce least-privilege access policies. |
+| *Data Protection* | Encrypted storage backends and secure backup transfer protocols to protect data at rest and in transit. |
+| *Audit Logging* | Comprehensive logging of user and system activities to support compliance, auditing, and troubleshooting requirements. |
+| *Provisioning* | Fully automated provisioning and lifecycle management through APIs or the web management interface. |
 
 The service architecture is built on a Proxmox cluster consisting of multiple physical nodes connected via a high-speed network.  
 Each node contributes CPU, memory, and storage resources to a shared resource pool managed by Proxmox VE.  
+
 The main components of the service are:
 
-- *Hypervisor* → Proxmox VE with KVM (for full virtualization).
-- *Cluster management* → centralized management via Proxmox Cluster Manager with quorum-based consistency.
-- *Storage backend* → shared storage using Ceph supporting redundancy, scalability.
-- *Networking* → virtual networking implemented through Linux bridges or VLAN tagging, with optional SDN integration for advanced network segmentation.
-- *Management interface* → Web-based GUI and REST API for VM lifecycle operations (creation, modification, deletion, migration, snapshot, backup, restore).
+| COMPONENT | DESCRIPTION |
+|----------|----------|
+| *Hypervisor* | • Proxmox VE based on the KVM hypervisor for enterprise-grade virtual machine virtualization.<br>• Provides secure, high-performance, and fully isolated workloads. |
+| *Cluster Management* | • Centralized administration through Proxmox Cluster Manager.<br>• Quorum-based cluster consistency ensures high availability and coordinated operations across nodes. |
+| *Storage Backend* | • Shared storage powered by Ceph.<br>• Delivers redundancy, scalability, and resilient data storage for virtual workloads. |
+| *Networking* | • Virtual networking based on Linux bridges and VLAN tagging.<br>• Optional SDN integration for advanced network segmentation and traffic management. |
+| *Management Interface* | • Web-based graphical interface and REST APIs for infrastructure management.<br>• Supports the complete VM lifecycle, including provisioning, modification, migration, snapshots, backup, restore, and decommissioning. |
 
 The services offer the following advantages:
 
 | FEATURE | DESCRIPTION |
 |----------|----------|
-| **Cost Reduction** | Eliminates upfront investments in physical hardware, hypervisor licensing, and datacenter infrastructure, reducing capital expenditure and operational complexity. |
-| **Flexibility** | Compute, memory, and storage resources can be scaled up or down rapidly to meet changing business and workload requirements. |
-| **Faster Time-to-Market** | Virtual environments can be provisioned quickly, making the platform ideal for testing, development, and rapid deployment of new services and applications. This significantly reduces provisioning and approval times within the organization. |
-| **Capital and Resource Optimization** | Unused resources are dynamically shared across tenants, maximizing infrastructure utilization and improving capital efficiency compared to underutilized dedicated environments. |
-| **Business Continuity** | Integrated backup and High Availability (HA) capabilities ensure service continuity in the event of hardware failures, reducing operational risks for business-critical applications. |
+| *Cost Reduction* | Eliminates upfront investments in physical hardware, hypervisor licensing, and datacenter infrastructure, reducing capital expenditure and operational complexity. |
+| *Flexibility* | Compute, memory, and storage resources can be scaled up or down rapidly to meet changing business and workload requirements. |
+| *Faster Time-to-Market* | Virtual environments can be provisioned quickly, making the platform ideal for testing, development, and rapid deployment of new services and applications. This significantly reduces provisioning and approval times within the organization. |
+| *Capital and Resource Optimization* | Unused resources are dynamically shared across tenants, maximizing infrastructure utilization and improving capital efficiency compared to underutilized dedicated environments. |
+| *Business Continuity* | Integrated backup and High Availability (HA) capabilities ensure service continuity in the event of hardware failures, reducing operational risks for business-critical applications. |

@@ -1,0 +1,1168 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Hybrid Services - Leonardo Cloud Everywhere Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/print-site.css">
+    
+      <link rel="stylesheet" href="../css/print-site-material.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/eng-standard-theme.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/fabric.min.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/table.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/toc.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/language-switcher.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#hybrid-services" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Leonardo Cloud Everywhere Documentation" class="md-header__button md-logo" aria-label="Leonardo Cloud Everywhere Documentation" data-md-component="logo">
+      
+  <img src="../assets/images/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Leonardo Cloud Everywhere Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Hybrid Services
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Leonardo Cloud Everywhere Documentation" class="md-nav__button md-logo" aria-label="Leonardo Cloud Everywhere Documentation" data-md-component="logo">
+      
+  <img src="../assets/images/logo.png" alt="logo">
+
+    </a>
+    Leonardo Cloud Everywhere Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    General Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../IaaS/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Infrastructure as a Service (IaaS)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CaaS/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Container as a Service (CaaS)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PaaS/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Platform as a Service (PaaS)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hybrid Services
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Reference/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../DC/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Center Description
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Price/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Price List
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Provisioning/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Provisioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ITSM/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Service Management
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../SLA/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Service Level Agreement (SLA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Test/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test Account Management
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Certifications/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Certifications
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Security/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Faq/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Frequently Asked Questions (FAQ)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#general-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        General features
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="General features">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#supply-chain-for-storage-hardware" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Supply Chain for Storage Hardware
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#software-architecture-and-development" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Software Architecture and Development
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#software-licensing-transparency-and-adaptability" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Software Licensing, Transparency, and Adaptability
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#security-patch-management-capabilities-independent-of-non-eu-vendors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Security Patch Management Capabilities Independent of Non-EU Vendors
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#list-of-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        List of Services
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="List of Services">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#edge-location-pool-small-confidential" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Edge Location - Pool Small (Confidential)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Edge Location - Pool Small (Confidential)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#services-description" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Services Description
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#features-and-advantages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Features and Advantages
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bulk-data-transfer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bulk Data Transfer
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Bulk Data Transfer">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#service-description" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Service Description
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#features-and-advantages_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Features and Advantages
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="hybrid-services">Hybrid Services</h1>
+<h2 id="general-features">General features</h2>
+<h3 id="supply-chain-for-storage-hardware">Supply Chain for Storage Hardware</h3>
+<p>The supply chain for the specialized storage hardware used in the context of this service is a meticulously orchestrated ecosystem designed to ensure reliability, scalability, and compliance with stringent enterprise standards.  </p>
+<p>The hardware components—primarily high-capacity storage appliances equipped with solid-state drives (SSD) or hybrid storage configurations—are sourced through a vetted network of global manufacturers and distributors, emphasizing compatibility, resilience, and sustained performance under demanding operational conditions.  </p>
+<p>Raw materials and core electronic components typically originate from certified suppliers with strict quality controls and compliance certifications, encompassing ISO standards for manufacturing and environmental responsibility. These parts undergo assembly and rigorous quality assurance testing in strategically located manufacturing centers equipped with state-of-the-art fabrication and diagnostics tools to meet the exacting requirements of enterprise-grade data transfer solutions.  </p>
+<p>The finished appliances are then integrated with proprietary firmware and security modules before being provisioned at distribution hubs. These hubs serve as staging areas where customization—such as encryption key injection, network configuration, and audit logging setup—is applied in accordance with customer-specific parameters and security policies. From there, logistics chains involve carefully coordinated transportation utilizing trusted carriers capable of maintaining chain-of-custody protocols, tamper-proof packaging, and real-time tracking until delivery to the client site. </p>
+<p>This layered, end‑to‑end supply chain ensures that hardware is not only performant but also secure and fully traceable throughout its lifecycle, from component sourcing to customer deployment and eventual return for data ingestion and secure sanitization.</p>
+<h3 id="software-architecture-and-development">Software Architecture and Development</h3>
+<p>The software underpinning the service is architected and developed by a dedicated specialized team comprising systems architects, software engineers, and security experts. This team typically operates within a corporate research and development environment with a focus on distributed storage systems, secure data transfer protocols, and device management frameworks. </p>
+<p>System architecture is designed to be modular, supporting scalability and interoperability with diverse enterprise environments and cloud storage backends. Software modules encompass embedded device firmware, secure boot and attestation layers, transfer orchestration engines, encryption key management subsystems, and centralized portals for device tracking, logging, and audit reporting.<br />
+Development activities are governed by agile methodologies, emphasizing iterative testing, continuous integration/continuous deployment (CI/CD) pipelines, and strict adherence to internal coding standards as well as external compliance frameworks such as SOC 2, ISO/IEC 27001, and GDPR where applicable.  </p>
+<p>Cross-functional teams collaborate closely with supply chain, security, and operations units to ensure that software updates are rigorously validated for reliability and security before full deployment.</p>
+<h3 id="software-licensing-transparency-and-adaptability">Software Licensing, Transparency, and Adaptability</h3>
+<p>The software components of the service embody a balanced approach to licensing and intellectual property protection, combining proprietary elements with open-source frameworks to facilitate transparency, security scrutiny, and adaptability.</p>
+<p>Core platform components leverage mature open-source libraries and protocols vetted by the community for security and performance, enabling rights for the client or partners to audit, adapt, and extend functionalities within defined license parameters (such as Apache 2.0, MIT, or similar permissive licenses).  </p>
+<p>For proprietary modules—particularly those dealing with encryption, device attestation, and logistics orchestration—customers and regulatory auditors are granted access to source code under non-disclosure agreements or via escrow arrangements to meet compliance and due diligence requirements. This ensures trust in the software stack’s integrity, fosters collaborative innovation in extended use cases, and mitigates vendor lock-in risks.</p>
+<h3 id="security-patch-management-capabilities-independent-of-non-eu-vendors">Security Patch Management Capabilities Independent of Non-EU Vendors</h3>
+<p>To address geopolitical and regulatory concerns, the service provider maintains a robust local capability for developing, testing, and applying security patches independently of non-European Union (EU) vendors.  </p>
+<p>This strategy encompasses a dedicated European-based security engineering team integrated within the broader development organization, empowered to rapidly respond to emerging vulnerabilities and compliance directives. The team employs advanced vulnerability scanning, static and dynamic code analysis, and threat modeling tools supported by incident response program.  </p>
+<p>Patch development follows a rigorous lifecycle: discovery, analysis, coding remediation, multi-environment testing—including integration and regression—and staged rollout guided by well-defined risk criteria and communication protocols with customers.  </p>
+<p>This autonomous ecosystem reduces dependency on foreign-sourced software updates for critical security components, minimizes patching latency, and aligns with EU data sovereignty frameworks, reinforcing trust and operational continuity for customers with stringent data protection and audit requirements.</p>
+<h2 id="list-of-services">List of Services</h2>
+<p>The following table lists the services included in the <em>Hybrid</em> category.</p>
+<table>
+<thead>
+<tr>
+<th>FAMILY</th>
+<th>SERVICES</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Hybrid</em></td>
+<td>• <a href="#edge">Edge Location - Pool Small (Confidential</a><br>• <a href="#bulk">Bulk Data Transfer</a><br></td>
+</tr>
+</tbody>
+</table>
+<figcaption>ist of families and related Hybrid services</figcaption>
+
+<p><a id="edge"></a></p>
+<h3 id="edge-location-pool-small-confidential">Edge Location - Pool Small (Confidential)</h3>
+<p><a href="../assets/images/extract/media/edge.png"><figure><img src="../assets/images/extract/media/edge.png" /><figcaption>Edge Location - Pool Small (Confidential) Interface</figcaption></figure></a></p>
+<h4 id="services-description">Services Description</h4>
+<p>The Edge Location Service provides a localized computing platform delivered across distributed edge locations, designed to offer low-latency processing, high availability, and centralized management.<br />
+Built on Proxmox Virtual Environment as the core virtualization layer and integrated with a Leonardo Secure Cloud Management Platform (SCMP) for orchestration, automation, and governance, the service enables customers to deploy, manage, and scale applications and workloads directly at the edge, close to the point of data generation or consumption.<br />
+The edge infrastructure operates as an extension of the corporate or hybrid cloud environment, maintaining consistent operational standards, security policies, and automation capabilities.</p>
+<p>The service is sized in host unit. A single unit is composed by 3 Hosts, with the following settings: 2x 24 Core CPU - 512 GB RAM - 32 TB SSD.</p>
+<h4 id="features-and-advantages">Features and Advantages</h4>
+<p>The main functional capabilities of the service are:</p>
+<table>
+<thead>
+<tr>
+<th>PLATFORM CAPABILITY</th>
+<th>DESCRIPTION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Application Hosting</em></td>
+<td>• Execution of container-based and virtual machine–based applications.<br>• Support for real-time workloads, IoT scenarios, and local data processing.<br>• Automated provisioning of application environments through CMP orchestration.</td>
+</tr>
+<tr>
+<td><em>Multi-tenant Resource Management</em></td>
+<td>• Logical segmentation of resources across tenants and business units.<br>• Quota-based allocation of CPU, memory, storage, and network resources.<br>• Role-based access control with differentiated permissions.</td>
+</tr>
+<tr>
+<td><em>Automation &amp; Orchestration</em></td>
+<td>• Automated provisioning of virtual machines, containers, and PaaS components.<br>• Standardized deployment workflows.<br>• End-to-end lifecycle management, including creation, updates, and decommissioning of workloads.</td>
+</tr>
+<tr>
+<td><em>Governance &amp; Security</em></td>
+<td>• Integration with Identity &amp; Access Management (IAM) systems.<br>• Enforcement of security and compliance policies.<br>• Centralized logging, audit trails, and continuous monitoring.</td>
+</tr>
+<tr>
+<td><em>High Availability &amp; Resilience</em></td>
+<td>• Proxmox high-availability clustering with automated failover.<br>• Fault isolation and infrastructure resilience.<br>• Integrated backup and restore capabilities.</td>
+</tr>
+</tbody>
+</table>
+<p>The Architectural components are: </p>
+<table>
+<thead>
+<tr>
+<th>ARCHITECTURAL COMPONENT</th>
+<th>DESCRIPTION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Edge Compute Layer (Proxmox VE)</em></td>
+<td>• KVM hypervisor and LXC container virtualization.<br>• Proxmox clusters with distributed resource management.<br>• Local or distributed storage through Ceph, ZFS, or shared storage systems.<br>• Virtual networking based on bridges, VLANs, and SDN capabilities.</td>
+</tr>
+<tr>
+<td><em>Secure Cloud Management Platform (SCMP)</em></td>
+<td>• Central orchestration system for managing distributed edge locations.<br>• Self-service portal for tenants and administrators.<br>• Policy engine for governance, permissions, and compliance enforcement.<br>• Monitoring, metering, and alerting capabilities.<br>• APIs for integration with external systems such as CI/CD, ITSM, and ERP platforms.</td>
+</tr>
+<tr>
+<td><em>Networking &amp; Connectivity</em></td>
+<td>• Secure connectivity between edge locations and datacenters through VPN, SD-WAN, or MPLS.<br>• Network segmentation through virtualization technologies.<br>• Support for public and private workload addressing.</td>
+</tr>
+<tr>
+<td><em>Integration with Enterprise Systems</em></td>
+<td>• Integration with corporate authentication systems such as LDAP, Active Directory, and SSO.<br>• Optional integration with Kubernetes for container-native workloads.<br>• Interoperability with public cloud platforms as part of a hybrid cloud model.</td>
+</tr>
+</tbody>
+</table>
+<p>Below are the technical and infrastructural requirements of cloud physical appliances that have been taken into consideration for the design of the technological solution for the services:</p>
+<table>
+<thead>
+<tr>
+<th>DATACENTER REQUIREMENT</th>
+<th>DESCRIPTION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Size &amp; Layout</em></td>
+<td>• Adequate space to accommodate the required racks.<br>• Support for standard rack sizes (42U, 45U, or 48U).<br>• Layout designed to ensure easy access for maintenance and component management.</td>
+</tr>
+<tr>
+<td><em>Cabling Infrastructure</em></td>
+<td>• Structured and organized cabling system.<br>• Clearly labeled and properly routed cables.<br>• Optimized layout to minimize interference and simplify maintenance activities.</td>
+</tr>
+<tr>
+<td><em>Ventilation &amp; Cooling</em></td>
+<td>• Appropriate ventilation and cooling systems to maintain optimal operating temperatures.<br>• Rack placement designed to prevent overheating and ensure reliable operation of IT equipment.</td>
+</tr>
+<tr>
+<td><em>Physical Security</em></td>
+<td>• Protection against unauthorized physical access.<br>• Security measures such as rack locks, biometric access controls, and continuous video surveillance.</td>
+</tr>
+<tr>
+<td><em>Power Capacity</em></td>
+<td>• Electrical infrastructure sized to support expected workloads.<br>• Power planning based on per-rack and overall datacenter capacity requirements.</td>
+</tr>
+<tr>
+<td><em>Redundant Power Supply</em></td>
+<td>• High-availability power infrastructure through UPS systems and emergency generators.<br>• Business continuity ensured in the event of primary power failures.</td>
+</tr>
+<tr>
+<td><em>Power Management</em></td>
+<td>• Monitoring and management of energy consumption.<br>• Optimization of power utilization to improve operational efficiency and reduce costs.</td>
+</tr>
+<tr>
+<td><em>Energy Efficiency</em></td>
+<td>• Adoption of energy-efficient equipment and infrastructure.<br>• Alignment with datacenter energy management best practices to reduce environmental impact.</td>
+</tr>
+</tbody>
+</table>
+<p><a href="../assets/images/extract/media/energy.png"><figure><img src="../assets/images/extract/media/energy.png" /><figcaption>Rack energy power output</figcaption></figure></a></p>
+<p><a href="../assets/images/extract/media/power.png"><figure><img src="../assets/images/extract/media/power.png" /><figcaption>Power and BTU of appliances</figcaption></figure></a></p>
+<p>The service offers the following advantages:</p>
+<table>
+<thead>
+<tr>
+<th>ADVANTAGES</th>
+<th>DESCRIPTION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Reduced Latency</em></td>
+<td>• Processing takes place closer to the data source.<br>• Improved performance for IoT, analytics, and real-time applications.</td>
+</tr>
+<tr>
+<td><em>Operational Continuity</em></td>
+<td>• Edge sites remain operational even during connectivity disruptions with the central datacenter.<br>• Increased service availability and business continuity.</td>
+</tr>
+<tr>
+<td><em>Local Data Compliance</em></td>
+<td>• Data remains within defined geographic boundaries.<br>• Facilitates compliance with regulatory and data sovereignty requirements.</td>
+</tr>
+<tr>
+<td><em>Accelerated Innovation</em></td>
+<td>• Rapid deployment of new services across multiple edge locations.<br>• Centralized orchestration enables faster rollout and reduced time-to-market.</td>
+</tr>
+<tr>
+<td><em>Unified Management</em></td>
+<td>• Single platform for managing edge and cloud resources.<br>• Automation of provisioning and routine operations reduces operational costs.</td>
+</tr>
+<tr>
+<td><em>Modular Scalability</em></td>
+<td>• Fast expansion of the infrastructure through the addition of new edge nodes.<br>• Consistent security policies and centralized logging across all locations.</td>
+</tr>
+<tr>
+<td><em>Architectural Flexibility</em></td>
+<td>• Support for virtual machine–based, containerized, and hybrid workloads.<br>• Flexible deployment model to accommodate diverse application requirements.</td>
+</tr>
+<tr>
+<td><em>Operational Efficiency</em></td>
+<td>• Standardized processes for deployment, lifecycle management, and governance.<br>• Simplified operations and improved consistency across distributed environments.</td>
+</tr>
+</tbody>
+</table>
+<p><a id="bulk"></a></p>
+<h3 id="bulk-data-transfer">Bulk Data Transfer</h3>
+<h4 id="service-description">Service Description</h4>
+<p>The Bulk Data Transfer service provides a managed solution for transferring large volumes of data using specialized high-capacity storage hardware and a secure, audited delivery process.<br />
+The service is designed as a full-lifecycle, enterprise-grade data transfer mechanism: from sourcing and provisioning storage appliances to secure transport, data ingestion, and integration with the customer’s infrastructure. It is aimed at scenarios where massive datasets need to be moved reliably and according to strict compliance and security requirements.</p>
+<h4 id="features-and-advantages_1">Features and Advantages</h4>
+<p>The main features of the service are:</p>
+<table>
+<thead>
+<tr>
+<th>FEATURE</th>
+<th>DESCRIPTION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Specialized High-Capacity Storage Appliances</em></td>
+<td>• Purpose-built storage hardware based on SSD or hybrid drive technologies.<br>• Components sourced through a vetted supply chain of certified manufacturers and distributors.<br>• Optimized for secure, high-capacity data transfer and storage.</td>
+</tr>
+<tr>
+<td><em>Secure Hardware Supply Chain &amp; Lifecycle</em></td>
+<td>• Controlled sourcing of raw materials and hardware components.<br>• Quality-controlled assembly with firmware and security module integration.<br>• Tamper-proof packaging and secure chain-of-custody throughout transportation and delivery.</td>
+</tr>
+<tr>
+<td><em>Flexible &amp; Modular Software Architecture</em></td>
+<td>• Modular software stack including device firmware, secure boot, and attestation mechanisms.<br>• Transfer orchestration engines and encryption key management services.<br>• Centralized portals for device tracking, logging, monitoring, and auditing.</td>
+</tr>
+<tr>
+<td><em>Compliance-Oriented Licensing &amp; Transparency</em></td>
+<td>• Core components leverage open-source libraries under permissive licenses (e.g., Apache 2.0, MIT).<br>• Proprietary modules for encryption, attestation, and logistics orchestration are available under NDA or escrow agreements.<br>• Supports auditability, compliance verification, and due diligence processes.</td>
+</tr>
+<tr>
+<td><em>Autonomous EU-Based Security Patch Management</em></td>
+<td>• Security patches are developed, validated, and deployed by a European-based security engineering team.<br>• Eliminates dependency on non-EU vendors for critical security updates.<br>• Supports data sovereignty and compliance with European regulatory requirements.</td>
+</tr>
+</tbody>
+</table>
+<p>The main component capabilities of the service are:</p>
+<table>
+<thead>
+<tr>
+<th>COMPONENT</th>
+<th>DESCRIPTION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Storage Hardware Appliances</em></td>
+<td>• High-capacity SSD and hybrid storage devices.<br>• Procured through a certified global supply chain.<br>• Assembled, validated, and tested prior to deployment.</td>
+</tr>
+<tr>
+<td><em>Firmware &amp; Security Modules</em></td>
+<td>• Firmware provisioning tailored to customer-specific requirements.<br>• Integrated security mechanisms including Secure Boot, device attestation, and encryption key injection.<br>• Ensures trusted device initialization and secure operation.</td>
+</tr>
+<tr>
+<td><em>Transfer Orchestration Engine &amp; Management Portal</em></td>
+<td>• Centralized platform for orchestrating data transfer workflows.<br>• Device tracking, status monitoring, logging, and audit capabilities.<br>• Management interfaces for provisioning and operational control.</td>
+</tr>
+<tr>
+<td><em>Compliance &amp; Governance Subsystems</em></td>
+<td>• Licensing, auditing, and governance capabilities.<br>• Security patch management infrastructure.<br>• Compliance with regulatory and security frameworks such as GDPR and industry standards.</td>
+</tr>
+<tr>
+<td><em>Logistics &amp; Delivery Chain</em></td>
+<td>• Secure logistics process for transporting physical storage appliances.<br>• Tamper-proof packaging and chain-of-custody procedures.<br>• End-to-end shipment tracking until delivery at the customer site.</td>
+</tr>
+</tbody>
+</table>
+<p>The service offers the following advantages:</p>
+<table>
+<thead>
+<tr>
+<th>ADVANTAGES</th>
+<th>DESCRIPTION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Enterprise-Grade Reliability &amp; Trustworthiness</em></td>
+<td>• Secure and traceable data transfer enabled by a rigorously controlled supply chain.<br>• End-to-end auditability ensures high levels of trust, compliance, and operational reliability.</td>
+</tr>
+<tr>
+<td><em>Vendor Independence &amp; Transparency</em></td>
+<td>• Hybrid approach combining open-source and audited proprietary components.<br>• Reduces vendor lock-in while improving auditability, flexibility, and long-term adaptability.</td>
+</tr>
+<tr>
+<td><em>Regulatory &amp; Compliance Readiness</em></td>
+<td>• EU-based security patch lifecycle aligned with data sovereignty requirements.<br>• Architecture designed to simplify compliance with GDPR and industry security standards.</td>
+</tr>
+<tr>
+<td><em>Scalability &amp; Flexibility</em></td>
+<td>• Modular architecture supports incremental capacity expansion.<br>• Easily adapts to different workloads, business requirements, and large-scale data transfer scenarios.</td>
+</tr>
+<tr>
+<td><em>Reduced Operational Burden</em></td>
+<td>• Hardware sourcing, secure logistics, firmware provisioning, and security configuration are fully managed by the service.<br>• Allows customers to focus on business operations rather than infrastructure management.</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.top", "search.highlight", "search.suggest"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="../js/print-site.js"></script>
+      
+        <script src="../assets/js/toc.js"></script>
+      
+        <script src="../assets/js/language-switcher.js"></script>
+      
+    
+  </body>
+</html>

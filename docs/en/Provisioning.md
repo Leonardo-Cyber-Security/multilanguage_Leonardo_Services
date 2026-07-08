@@ -4,10 +4,12 @@ In this section you can find information about the provisioning of the services 
 
 ## Creation of Provisionings
 
+The services of the Leonardo Cloud Everywhere (LCE) suite are delivered and managed through **Leonardo MovinCloud** platform.  
+Through its self-service portal, MovinCloud provides centralized provisioning, orchestration, management, and governance of IaaS, CaaS, and PaaS services, automating resource deployment and lifecycle operations while providing real-time visibility into subscribed resources within a secure and governed environment.
+
 ### Provisioning of "Physical Resources"
 
-Generally, service provisioning is done through the Leonardo Security Cloud Management Platform console.  
-Using the tabs in the console's provisioning functionality, you can view lists of provisionable resources, such as Virtual Machines, Storage, and Kubernetes.  
+Using the tabs in the console's provisioning functionality of the **Leonardo MovinCloud** platform, you can view lists of provisionable resources, such as Virtual Machines, Storage, and Kubernetes.  
 The features available for these items are identical; only the parameters entered during creation differ.
 
 [![Tabs for resource creation](assets/images/extract/media/image290.png)](assets/images/extract/media/image290.png)

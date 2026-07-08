@@ -38,7 +38,7 @@ The implementation is based on a private and secure Kubernetes infrastructure, i
 Features included:
 
 | FEATURE | DESCRIPTION |
-|----------|----------|
+| --- | --- |
 | **Automated container orchestration** | Automated deployment, management, scaling, and lifecycle operations of containerized applications through Kubernetes orchestration. |
 | **High Availability** | Architecture designed to provide resilience and service continuity, ensuring workloads remain available even in the event of infrastructure failures. |
 | **Auto-scaling** | Dynamic allocation and adjustment of compute resources based on workload demands and application requirements, optimizing performance and resource utilization. |

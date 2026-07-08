@@ -150,7 +150,7 @@ Below is the list of services belonging to the Security family:
 
 - [Identity & Access Management Service](#IAM)
 - [Key Vault as a Service - Standard](#key-vault)
-- [End point protection](#endpoint)
+- [Endpoint protection](#endpoint)
 - [NGFW Platform](#ngfw)
 
 <a id="IAM"></a>
@@ -933,7 +933,7 @@ Below is the list of services belonging to the Artificial Intelligence (AI) fami
 
 - [AI Platform](#AI-platform)
 
-<a id="ai-platform"></a>
+<a id="AI-platform"></a>
 
 ### AI Platform services
 

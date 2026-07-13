@@ -69,7 +69,7 @@ For each service, you can choose from three alternative purchase options:
 
 |SKU|Service|Unit|Value|PAYG (Monthly)|1Y Reserved|3Y Reserved|
 |------| ------| ---| ----| -------------| ----------| ----------|
-|SK-AI-0012|[AI Platform](PaaS.md#AI-platform)|GPU|1 GPU H200|1.281,30€|13.838,03€|36.901,40€|
+|SK-AI-0012|[AI Platform](PaaS.md#AI-platform)|GPU|1 partition of GPU H200|6.896,91€|74.486,63€|198.631,00€|
 <figcaption>Price list of the Artificial Intelligence (AI) Family Services</figcaption>
 
 ## Database Services Price List

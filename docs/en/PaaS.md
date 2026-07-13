@@ -935,138 +935,24 @@ Below is the list of services belonging to the Artificial Intelligence (AI) fami
 
 <a id="AI-platform"></a>
 
-### AI Platform services
+### AI Platform 
 
-The AI Platform offering provides a modular and scalable environment designed to enable organizations to adopt, manage, and operationalize AI capabilities across a wide range of business and operational use cases. 
+The **AI Platform** provides a PaaS platform with ready-to-use capabilities for AI-based processing of audio, video, images, and text, together with tools for AI model training and deployment and advanced *Generative AI* services, including *AI Search with Agentic RAG* and *Small Language Models (SLMs)*.
 
-Built on a cloud-native architecture, the platform provides a set of complementary managed PaaS services that support the development, deployment, and consumption of AI-powered applications while ensuring security, governance, and operational efficiency.
+The platform also provides *managed GPU resources* to accelerate AI and Machine Learning workloads, delivering enterprise-grade performance, scalability, security, and governance.
 
-The AI Platform is designed to accelerate the adoption of Generative AI and intelligent automation technologies, enabling organizations to leverage their data and knowledge assets through advanced search, language models, and AI-enabled tools.
+The platform consists of a set of *modular PaaS services* that can be subscribed individually or combined according to specific business and project requirements. The main services are listed in the table below.
 
-The offering is composed of the following services:
-
-| SERVICE | DESCRIPTION |
-|----------|----------|
-| *AI search service* | Provides intelligent search and knowledge retrieval capabilities, enabling users and applications to discover, access, and interact with information distributed across enterprise data sources through semantic search and Retrieval-Augmented Generation (RAG) techniques. |
-| *AI SLM service* | Provides access to Small Language Models (SLMs) optimized for enterprise use cases, delivering efficient, secure, and cost-effective natural language processing capabilities for inference, conversational AI, content generation, and domain-specific applications. |
-
-The following sections provide a detailed description of each service, outlining their features, capabilities, and benefits within the AI Platform ecosystem.
-
-#### AI Search - RAG Service
-
-[![AI Search - RAG Service interface](assets/images/extract/media/AIsearch.png)](assets/images/extract/media/AIsearch.png)
-
-##### Service Description
-
-AI Search-RAG is a system developed by Leonardo for automatically generating answers to user-generated questions using context and information from reliable data sources.  
-It can be integrated into environments requiring a virtual assistant capable of responding using reliable, contextualized information.
-
-The system generates answers by first searching for relevant information or passages from a reliable external knowledge base using AGENTIC RAG (Retrieval-Augmented Generation) techniques.  
-This service allows for better contextualization of the search, further improving the quality and accuracy of the generated answers compared to traditional text-based RAGs.
-
-AI Search allows individuals and organizations to quickly access relevant, contextualized information through a simple and intuitive graphical interface built on a chat model, improving efficiency and productivity through advanced intelligent search tools.
-
-The service is sized per GPU unit. Each unit consists of **one partition of an NVIDIA H200 GPU**.
-
-##### Features and Advantages
-
-The service offers the following key features:
-
-| FEATURE | DESCRIPTION |
-|----------|----------|
-| *Big Data PaaS Data Lake integration* | Leverages the Big Data PaaS Data Lake service to meet object storage requirements and provide a scalable foundation for enterprise knowledge retrieval. |
-| *Optimized language models and embeddings* | Uses optimized Large Language Models (LLMs) and embedding models to provide relevant responses tailored to specific business contexts and user needs. |
-| *User authentication* | Integrates with existing security protocols to ensure controlled and secure access to AI Search capabilities and indexed knowledge sources. |
-| *Natural language understanding* | Understands user queries expressed in natural language and provides coherent answers by retrieving relevant multimodal information from text and audio sources. |
-| *Multilingual model support* | Supports multilingual models to enable search, retrieval, and interaction across different languages and knowledge domains. |
-| *Feedback collection* | Collects user feedback after query resolution to support continuous improvement of search relevance and answer quality. |
-| *User-based document segmentation* | Enables document segmentation by user to support access control, personalization, and context-aware knowledge retrieval. |
-
-The following table summarizes the components of the service:
-
-| COMPONENT | DESCRIPTION |
-|----------|----------|
-| *Model Repository* | At a minimum, a virtual assistant and an embedding model are required. |
-| *Vector Database and Search Engine* | It uses a vector database that stores vector representations (embeddings) of the input data, allowing documents and information to be retrieved based on their meaning (semantic search). It also uses a traditional search engine (lexical search) that operates on text and metadata, performing searches based on keywords and structured criteria (e.g., BM25, TF-IDF). |
-| *Document Manager* | Responsible for retrieving documentation from a specific repository and indexing it in the vector database for use in user queries. |
-
-AI Search is composed of three layers:
-
-| LAYER | DESCRIPTION |
-|----------|----------|
-| *Data layer* | Represents the database and the primary source of information. |
-| *Analysis layer* | Responsible for all processing, analysis, and generation of answers to user queries. It includes the Retriever and the Generator, responsible for retrieving the most relevant information and creating coherent and personalized responses, respectively. |
-| *User layer* | Interface through which the user interacts directly with the service, offering the ability to query the knowledge base, view answers with referenced sources, manage documents, and provide feedback. |
-
-The service offers the following advantages:
-
-| ADVANTAGE | DESCRIPTION |
-|----------|----------|
-| *Access to up-to-date knowledge* | Answers are always based on the most recent internal and external documents. |
-| *Reduced operational costs* | Less time is spent on manual searches and repetitive support activities. |
-| *Improved customer/employee experience* | Provides relevant, clear, and personalized answers tailored to user needs. |
-| *Increased competitiveness* | Leverages proprietary organizational knowledge in addition to publicly available information. |
-| *Risk mitigation* | Reduces errors and hallucinations, increasing the relevance and accuracy of responses. |
-| *Upgradability without retraining* | Knowledge can be updated by simply refreshing the document repository or database without retraining the underlying language model. |
-| *Hybrid vector search* | Combines semantic search with traditional text-based search techniques to improve retrieval effectiveness. |
-| *Model efficiency* | An LLM-based orchestration model oversees activities and decisions while coordinating simpler specialized models or agents. |
-| *Traceability and transparency* | Enables the display of cited sources used to generate responses, improving trust and explainability. |
-| *Bias reduction* | By leveraging vector database indexing, the orchestration model receives context that is relevant to the user’s query, improving response quality and reducing bias. |
-
-#### AI SLM service
-
-[![](assets/images/extract/media/LLM01.png)](assets/images/extract/media/LLM01.png)
-[![AI SLM/LLM Services interface](assets/images/extract/media/LLM02.png)](assets/images/extract/media/LLM02.png)
-
-##### Services Description
-
-The AI SLM Service is a Generative AI Platform-as-a-Service (PaaS) developed by Leonardo that provides optimized natural language processing and inference capabilities through the use of Small Language Models (SLMs).  
-
-Designed for enterprise and public administration environments, the service enables organizations to integrate Generative AI capabilities into their applications and business processes while maintaining control over resource consumption, performance, and operational costs.  
-SLMs are lightweight and efficient language models optimized for domain-specific use cases, offering fast and accurate responses for targeted natural language tasks such as text classification, content generation, summarization, information extraction, conversational assistants, and workflow automation.  
-
-The service is particularly suitable for organizations seeking to deploy AI-powered applications without the complexity and computational requirements typically associated with larger language models.  
+| *Category* | *Services* | *Description* |
+|------------|------------|---------------|
+| *AI Audio* | *Speech to Text*, *Audio Analytics* | AI services for automatic speech transcription, speech recognition, and intelligent audio analysis, including the detection of events, patterns, and relevant insights. |
+| *Generative AI* | *AI SLM (Small Language Models)* | Service for running and deploying Small Language Models optimized for enterprise use cases, providing low latency, high efficiency, and domain-specific customization capabilities. |
+| *AI Image* | *OCR (Optical Character Recognition)* | Service for extracting text and structured information from digital documents, scanned images, and PDFs through advanced optical character recognition. |
+| *AI Text* | *Translation*, *AI Search (Agentic RAG)*, *Text Analytics* | Services for multilingual machine translation, semantic search powered by Agentic RAG, and advanced text analytics, including classification, entity extraction, summarization, and semantic analysis. |
+| *AI Tools* | *AI Workflow*, *Vector DB*, *AI Platform (1 Worker – 1 GPU)* | Supporting components for developing and orchestrating AI solutions, including workflow orchestration, vector database services for RAG applications, and a managed AI platform with dedicated GPU resources for training and inference workloads. |
+| *AI Video* | *Video Analytics* | Intelligent video analysis service providing object detection, event detection, behavior analysis, and anomaly detection to support security, monitoring, and automation use cases. |
 
 The service is sized per GPU unit; each AI SLM Service unit consists of **one partition of an NVIDIA H200 GPU**.
-
-##### Features and Advantages 
-
-The service offers the following main features:
-
-| FEATURE | DESCRIPTION |
-|----------|----------|
-| *Tenant isolation* | Each customer is provided with a dedicated tenant within the customer infrastructure, ensuring complete isolation of data, configurations, and deployed models. |
-| *Resource allocation* | Dedicated infrastructure resources (CPU, GPU, RAM, and Storage) are assigned to each tenant and sized according to workload requirements. |
-| *Auto-scaling* | Tenant resources can automatically scale in response to workload variations, ensuring service continuity and performance optimization. |
-| *Cloud-native deployment* | The service is deployed within the customer tenant in cloud-native mode on the OpenShift platform, ensuring portability, resilience, and standardized operational procedures. |
-| *Centralized observability* | Provides centralized monitoring capabilities, including log collection, metrics, and alerting, enabling complete observability, auditing, and advanced troubleshooting. |
-| *PaaS integration* | Leverages platform services for storage, networking, security, and identity management, ensuring compliance with project requirements while benefiting from shared infrastructure services. |
-
-The service features a modular architecture designed to ensure scalability, workload segregation, and seamless integration into enterprise and public administration processes.
-
-| COMPONENT | DESCRIPTION |
-|----------|----------|
-| *API Layer* | Provides access to SLM capabilities through REST APIs for integration with existing systems or through a web-based user interface for direct interaction. |
-| *Inference Layer* | The core component of the service, where Small Language Models are deployed and executed. |
-| *Inference Engine* | Executes language models optimized for low latency, resource efficiency, and predictable performance. |
-| *Model Pool Management* | Maintains a catalog of validated and pre-configured SLMs that can be selected according to specific business requirements. Only one model is active per tenant at any given time. |
-| *Platform Layer* | Provides cross-functional platform services supporting the operation and management of the service. |
-| *Resource Management & Scaling* | Provides dynamic allocation of computational resources (CPU, GPU, RAM, and storage), load-based auto-scaling, and service lifecycle management. |
-
-The service offers the following advantages:
-
-| ADVANTAGE | DESCRIPTION |
-|----------|----------|
-| *Technological accessibility* | Enables access to Generative AI capabilities through intuitive interfaces and simplified integration mechanisms. |
-| *Reduced operational costs* | Eliminates the need for investments in dedicated AI infrastructure and complex model management activities. |
-| *Faster time-to-market* | Accelerates the adoption of AI-powered solutions through pre-configured and validated language models. |
-| *Operational efficiency* | Automates repetitive tasks, reducing processing times and improving service quality. |
-| *Specialized AI capabilities* | Provides lightweight and domain-focused language models optimized for specific business and operational use cases. |
-| *Risk mitigation* | Leverages validated and pre-trained models without requiring advanced machine learning expertise. |
-| *Easy integration with existing systems* | Supports integration through APIs, microservices, and enterprise workflows. |
-| *Resource efficiency* | Optimized infrastructure utilization enables predictable costs and efficient consumption of computational resources. |
-| *Fast and simplified model testing* | Ready-to-use models can be evaluated through integrated playground capabilities available directly from the service interface. |
-| *Rapid prototyping and AI DevOps* | Provides a ready-to-use environment for developing, testing, and deploying AI-powered applications through standard interfaces and deployment workflows. |
 
 ## Database Family
 

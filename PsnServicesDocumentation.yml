@@ -9,7 +9,7 @@ resources:
   - repository: templates
     type: git
     name: 'ENG - Standard/ENG - Standard'
-    ref: 'refs/heads/debug/minio'
+    ref: 'refs/heads/main'
 variables:
 - group: 'mfe-var-group'
 - name: vmImageName

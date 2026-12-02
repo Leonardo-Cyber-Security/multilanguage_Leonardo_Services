@@ -1,0 +1,1855 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Data Centers Description - Leonardo Cloud Everywhere Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/print-site.css">
+    
+      <link rel="stylesheet" href="../css/print-site-material.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/eng-standard-theme.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/fabric.min.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/table.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/toc.css">
+    
+      <link rel="stylesheet" href="../assets/stylesheets/language-switcher.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#data-centers-description" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Leonardo Cloud Everywhere Documentation" class="md-header__button md-logo" aria-label="Leonardo Cloud Everywhere Documentation" data-md-component="logo">
+      
+  <img src="../assets/images/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Leonardo Cloud Everywhere Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Data Centers Description
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Leonardo Cloud Everywhere Documentation" class="md-nav__button md-logo" aria-label="Leonardo Cloud Everywhere Documentation" data-md-component="logo">
+      
+  <img src="../assets/images/logo.png" alt="logo">
+
+    </a>
+    Leonardo Cloud Everywhere Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    General Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../IaaS/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Infrastructure as a Service (IaaS)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CaaS/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Container as a Service (CaaS)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../PaaS/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Platform as a Service (PaaS)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Hybrid/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hybrid Services
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Reference/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Center Description
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Price/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Price List
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Provisioning/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Provisioning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ITSM/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Service Management
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../SLA/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Service Level Agreement (SLA)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Test/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test Account Management
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Certifications/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Certifications
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Security/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Faq/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Frequently Asked Questions (FAQ)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#general-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        General architecture
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#network-description" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Network description
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Network description">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#data-center-interconnection-dci" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Center Interconnection (DCI)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#network-architecture-components" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Network Architecture Components
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wide-area-network-wan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wide Area Network (WAN)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-centers-characteristics-and-technical-specification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data Centers characteristics and technical specification
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Data Centers characteristics and technical specification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#general-requirements-and-site-criteria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        General requirements and site criteria
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#technical-specifications" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Technical specifications
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Technical specifications">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-region-a-data-centers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Region A Data Centers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Region A Data Centers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dc-mi-1-bergamo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DC MI 1 Bergamo
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-region-b-data-centers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Region B Data Centers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Region B Data Centers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dc-ge-1-fiumara" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DC GE 1 Fiumara
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-region-c-data-centers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Region C Data Centers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Region C Data Centers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dc-rm-1-rome" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DC RM 1 Rome
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="data-centers-description">Data Centers Description</h1>
+<h2 id="general-architecture">General architecture</h2>
+<p>The Cloud Services described in the relevant categories are hosted in three Data Centers located in Italy and organized into three geographically distributed Regions: A, B, and C. Each Region includes one Data Center, as illustrated in the following architecture diagram.</p>
+<p><a href="../assets/images/extract/media/DC_design_light.png"><figure><img src="../assets/images/extract/media/DC_design.png" /><figcaption>Data Center Architecture and Interconnection</figcaption></figure></a></p>
+<p>Each Region currently consists of an Availability Zone (AZ) with a Data Center configured for business continuity. We are working to expand each Region to three AZs, each with three Data Centers, separated as the crow flies by tens of kilometers.</p>
+<p>Specifically, the following table shows the currently DC association for each region:</p>
+<table>
+<thead>
+<tr>
+<th>Region</th>
+<th>List of Data Centers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Region A</td>
+<td><a href="#MI1">DC MI 1 Bergamo</a></td>
+</tr>
+<tr>
+<td>Region B</td>
+<td><a href="#GE1">DC GE 1 Fiumara</a></td>
+</tr>
+<tr>
+<td>Region C</td>
+<td><a href="#RM1">DC RM 1 Rome</a></td>
+</tr>
+</tbody>
+</table>
+<figcaption>Nomenclature of DCs for each Region</figcaption>
+
+<p>The three Regions are interconnected through dedicated interregional backbones using IP/MPLS transport. As shown in the diagram, redundant bidirectional links connect Region A with Region B and Region A with Region C, supporting communication between the regional infrastructures.</p>
+<p>The following table summarizes the approximate geographical distances between the three Regions hosting the platform infrastructure:</p>
+<table>
+<thead>
+<tr>
+<th>SOURCE REGION</th>
+<th>DESTINATION REGION</th>
+<th>DISTANCE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Region A</td>
+<td>Region B</td>
+<td>&gt; 100 km</td>
+</tr>
+<tr>
+<td>Region A</td>
+<td>Region C</td>
+<td>&gt; 400 km</td>
+</tr>
+<tr>
+<td>Region B</td>
+<td>Region C</td>
+<td>&gt; 500 km</td>
+</tr>
+</tbody>
+</table>
+<p>Each Data Center provides the technical infrastructure required to host cloud workloads, including power supply, cooling, connectivity, physical security, and monitoring systems. Site-specific characteristics and certifications are described in the technical specifications below.</p>
+<p>Within each Data Center, infrastructure redundancy and High Availability mechanisms support local service continuity according to the deployed configuration. Geographic resilience and Disaster Recovery/Business Continuity (DR/BC) scenarios rely on the distribution of resources and the recovery arrangements configured across Regions.</p>
+<p>Data replication and workload recovery are implemented according to the architecture and supported capabilities of the selected services, taking into account interregional connectivity and service-specific continuity requirements.</p>
+<p>The Leonardo Movincloud platform standardizes service delivery across all Regions by exposing a unified API framework and a single management portal. This guarantees homogeneous provisioning, automation, monitoring, and failover operations, enabling consistent DR/BC plan design and execution regardless of workload placement.</p>
+<h2 id="network-description">Network description</h2>
+<p>The network is structured around three main components: </p>
+<ul>
+<li>Data Center Interconnection</li>
+<li>Wide Area Network</li>
+<li>Local Area Network</li>
+</ul>
+<h3 id="data-center-interconnection-dci">Data Center Interconnection (DCI)</h3>
+<p>Interconnection between the Data Centers relies on a high-capacity transport infrastructure built to ensure minimal latency, fault tolerance, and uninterrupted service.<br />
+Key elements include:</p>
+<h3 id="network-architecture-components">Network Architecture Components</h3>
+<table>
+<thead>
+<tr>
+<th>COMPONENT</th>
+<th>DESCRIPTION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>IP/MPLS backbone</em></td>
+<td>Fully redundant backbone infrastructure optimized for reliable, resilient, and high-performance routing across the network.</td>
+</tr>
+<tr>
+<td><em>DWDM technology</em></td>
+<td>Dense Wavelength Division Multiplexing (DWDM) technology supporting high-capacity optical transmission with very low latency and high bandwidth availability.</td>
+</tr>
+<tr>
+<td><em>VLAN-based segmentation</em></td>
+<td>Provides logical traffic isolation through VLANs, enabling secure multi-tenant environments and separation of traffic domains across different Organizations.</td>
+</tr>
+<tr>
+<td><em>Traffic management policies</em></td>
+<td>Controls routing behavior, traffic prioritization, and bandwidth allocation to ensure predictable performance and efficient resource utilization.</td>
+</tr>
+</tbody>
+</table>
+<p>The DCI enables operation in a multi-region configuration with three Availability Zones, essential for high availability, synchronous/asynchronous replication, and business continuity.</p>
+<h3 id="wide-area-network-wan">Wide Area Network (WAN)</h3>
+<p>The WAN provides secure, high-performance connectivity to external networks, supporting access to the services. It includes:</p>
+<table>
+<thead>
+<tr>
+<th>CATEGORY</th>
+<th>DESCRIPTION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Shared Internet connectivity</em></td>
+<td>Offers controlled access to platform services through shared Internet connectivity.</td>
+</tr>
+<tr>
+<td><em>Traffic management</em></td>
+<td>Provides traffic profiling tools for bandwidth management, flow optimization, and congestion prevention.</td>
+</tr>
+<tr>
+<td><em>Security and performance monitoring</em></td>
+<td>Includes IDS systems for threat detection and APM systems for application and service performance monitoring.</td>
+</tr>
+<tr>
+<td><em>Dedicated connectivity services</em></td>
+<td>Supports dedicated line aggregation, VPN connectivity, special-purpose links for data migration, and hosting of termination routers directly within the facilities.</td>
+</tr>
+</tbody>
+</table>
+<p>The WAN ensures each Organization has isolated, secure channels for interacting with the infrastructure while maintaining high security and reliability.</p>
+<h2 id="data-centers-characteristics-and-technical-specification">Data Centers characteristics and technical specification</h2>
+<p>This section lists the general characteristics and technical specifications of the Data Center.</p>
+<h3 id="general-requirements-and-site-criteria">General requirements and site criteria</h3>
+<p>The architecture is designed to meet high standards for security, resilience, and sustainability, aligned with TIER III certifications and current regulatory requirements.  </p>
+<p>The Data Centers are selected and designed to reduce environmental and external risks:</p>
+<ul>
+<li>Located in seismic zones classified as zone ≥3.</li>
+<li>Sited away from coasts, major rivers, and heavily trafficked areas.</li>
+<li>Positioned near metropolitan zones while maintaining low risk.</li>
+<li>Equipped with independent power feeds, not derived from the same medium/high-voltage substation.</li>
+</ul>
+<p>Compliance with key regulations is ensured.</p>
+<h3 id="technical-specifications">Technical specifications</h3>
+<p>This section lists the technical specifications for each Data Center.</p>
+<h4 id="the-region-a-data-centers">The Region A Data Centers</h4>
+<p><a id="MI1"></a></p>
+<h5 id="dc-mi-1-bergamo">DC MI 1 Bergamo</h5>
+<p><strong>General Specifications</strong></p>
+<table>
+<thead>
+<tr>
+<th>PARAMETER</th>
+<th>VALUE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total surface area</td>
+<td>17,600 m²</td>
+</tr>
+<tr>
+<td>Data hall surface area</td>
+<td>8,050 m²</td>
+</tr>
+<tr>
+<td>Number of independent data rooms</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Seismic risk profile</td>
+<td>Secure location</td>
+</tr>
+<tr>
+<td>Hydro-geological risk profile</td>
+<td>Secure location</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Building</strong></p>
+<table>
+<thead>
+<tr>
+<th>PARAMETER</th>
+<th>VALUE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data hall height</td>
+<td>3.5 m</td>
+</tr>
+<tr>
+<td>Upper plenum height</td>
+<td>2.5 m</td>
+</tr>
+<tr>
+<td>Lower plenum height</td>
+<td>2.0 m</td>
+</tr>
+<tr>
+<td>Raised floor load capacity</td>
+<td>2,000 kg/m² (distributed load); 1,000 kg/m² (concentrated load)</td>
+</tr>
+<tr>
+<td>External firewalls</td>
+<td>REI 240</td>
+</tr>
+<tr>
+<td>Internal firewalls</td>
+<td>REI 120</td>
+</tr>
+<tr>
+<td>Insulation system</td>
+<td>Double insulation with defrost system</td>
+</tr>
+<tr>
+<td>Loading bays</td>
+<td>Double loading bay</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Certifications &amp; Compliance</strong></p>
+<table>
+<thead>
+<tr>
+<th>CERTIFICATION / STANDARD</th>
+<th>DESCRIPTION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ANSI/TIA 942-B-2017 Rating 4</td>
+<td>Formerly Tier IV</td>
+</tr>
+<tr>
+<td>GO</td>
+<td>Guarantee of Energy Origin</td>
+</tr>
+<tr>
+<td>Code of Conduct for Data Center Energy Efficiency</td>
+<td>Energy efficiency best practices</td>
+</tr>
+<tr>
+<td>ISO 9001</td>
+<td>Quality management system</td>
+</tr>
+<tr>
+<td>ISO 14001</td>
+<td>Environmental management system</td>
+</tr>
+<tr>
+<td>ISO 22237</td>
+<td>Data centre facilities and infrastructure</td>
+</tr>
+<tr>
+<td>ISO 27001</td>
+<td>Information security management</td>
+</tr>
+<tr>
+<td>ISO 50001</td>
+<td>Energy management system</td>
+</tr>
+<tr>
+<td>ISO/IEC 27017</td>
+<td>Cloud security controls</td>
+</tr>
+<tr>
+<td>ISO/IEC 27018</td>
+<td>Protection of personal data in cloud environments</td>
+</tr>
+<tr>
+<td>ISO/IEC 27035</td>
+<td>Security incident and event management</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Connectivity</strong></p>
+<table>
+<thead>
+<tr>
+<th>PARAMETER</th>
+<th>VALUE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Points of entry</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Entrance rooms</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Main Distribution Areas (MDA)</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Carrier neutrality</td>
+<td>Carrier-neutral data center</td>
+</tr>
+<tr>
+<td>Managed connectivity</td>
+<td>Available</td>
+</tr>
+<tr>
+<td>Internet exchange connectivity</td>
+<td>Dual transmission system to Milan Internet eXchange (MIX)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Energy</strong></p>
+<table>
+<thead>
+<tr>
+<th>PARAMETER</th>
+<th>VALUE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Utility connection points</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Total IT power</td>
+<td>12 MW IT (2N redundant)</td>
+</tr>
+<tr>
+<td>UPS redundancy</td>
+<td>2N+1</td>
+</tr>
+<tr>
+<td>UPS type</td>
+<td>Double-conversion static</td>
+</tr>
+<tr>
+<td>Individual UPS power</td>
+<td>500 kVA</td>
+</tr>
+<tr>
+<td>UPS runtime</td>
+<td>15 minutes (emergency conditions); 40 minutes (standard conditions)</td>
+</tr>
+<tr>
+<td>Generator redundancy</td>
+<td>2N</td>
+</tr>
+<tr>
+<td>Generator type</td>
+<td>Diesel generator units</td>
+</tr>
+<tr>
+<td>Full-load autonomy</td>
+<td>26 hours (emergency conditions); 52 hours (standard conditions)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cooling</strong></p>
+<table>
+<thead>
+<tr>
+<th>PARAMETER</th>
+<th>VALUE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cooling technology</td>
+<td>Chilled water; water-to-water; water-to-air</td>
+</tr>
+<tr>
+<td>Primary cooling mode</td>
+<td>Groundwater cooling system</td>
+</tr>
+<tr>
+<td>Heat exchanger redundancy</td>
+<td>2N</td>
+</tr>
+<tr>
+<td>Groundwater extraction wells</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Emergency cooling mode</td>
+<td>Air/water chiller</td>
+</tr>
+<tr>
+<td>CRAH redundancy</td>
+<td>2N</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Security</strong></p>
+<table>
+<thead>
+<tr>
+<th>FEATURE</th>
+<th>DESCRIPTION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CCTV</td>
+<td>Continuous video surveillance</td>
+</tr>
+<tr>
+<td>Physical security</td>
+<td>24x7x365 on-site security personnel</td>
+</tr>
+<tr>
+<td>Parking areas</td>
+<td>Separate parking for employees and visitors</td>
+</tr>
+<tr>
+<td>Perimeter protection</td>
+<td>Vehicle bollards</td>
+</tr>
+<tr>
+<td>Access control</td>
+<td>Separate entrances for visitors and goods</td>
+</tr>
+<tr>
+<td>Secure access points</td>
+<td>Mantraps with anti-tailgating and anti-piggybacking systems</td>
+</tr>
+<tr>
+<td>NOC</td>
+<td>Network Operations Center</td>
+</tr>
+<tr>
+<td>SOC</td>
+<td>Security Operations Center</td>
+</tr>
+<tr>
+<td>FOC</td>
+<td>Facility Operations Center</td>
+</tr>
+<tr>
+<td>BMS</td>
+<td>Building Management System</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fire Prevention System</strong></p>
+<table>
+<thead>
+<tr>
+<th>PARAMETER</th>
+<th>VALUE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Air replacement rate</td>
+<td>2 volumes/hour</td>
+</tr>
+<tr>
+<td>Extinguishing system</td>
+<td>Inert gas</td>
+</tr>
+<tr>
+<td>Extinguishing gas</td>
+<td>IG-541</td>
+</tr>
+<tr>
+<td>Cylinder redundancy</td>
+<td>2N</td>
+</tr>
+<tr>
+<td>Smoke detection</td>
+<td>Highly sensitive smoke detection system</td>
+</tr>
+<tr>
+<td>Liquid leakage detection</td>
+<td>Available</td>
+</tr>
+<tr>
+<td>Module-level protection</td>
+<td>Dedicated fire detection and extinguishing system for each module</td>
+</tr>
+<tr>
+<td>Generator protection</td>
+<td>Standalone fire detection and extinguishing system for each generator unit</td>
+</tr>
+</tbody>
+</table>
+<h4 id="the-region-b-data-centers">The Region B Data Centers</h4>
+<p><a id="GE1"></a></p>
+<h5 id="dc-ge-1-fiumara">DC GE 1 Fiumara</h5>
+<p><strong>Building</strong></p>
+<table>
+<thead>
+<tr>
+<th>PARAMETER</th>
+<th>VALUE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data center classification</td>
+<td>Tier II</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Certifications &amp; Compliance</strong></p>
+<table>
+<thead>
+<tr>
+<th>CERTIFICATION</th>
+<th>DESCRIPTION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ISO 27001</td>
+<td>Information Security Management</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Connectivity</strong></p>
+<table>
+<thead>
+<tr>
+<th>FEATURE</th>
+<th>DESCRIPTION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Redundant dark fiber connectivity</td>
+<td>Two redundant dark fiber links (100 + 100 Gbps) between GE1 and GE2.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Energy</strong></p>
+<table>
+<thead>
+<tr>
+<th>CATEGORY</th>
+<th>FEATURE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Power Supply</td>
+<td>Two power supply branches (A and B) connected to the same substation, delivering up to 1 MW (500 kW + 500 kW).</td>
+</tr>
+<tr>
+<td>Substation Infrastructure</td>
+<td>3 × 1600 kVA transformers.</td>
+</tr>
+<tr>
+<td></td>
+<td>1 medium-voltage main switchboard.</td>
+</tr>
+<tr>
+<td></td>
+<td>2 low-voltage switchboards.</td>
+</tr>
+<tr>
+<td></td>
+<td>824 kW generator.</td>
+</tr>
+<tr>
+<td></td>
+<td>320 kW UPS.</td>
+</tr>
+<tr>
+<td>Roadmap</td>
+<td>Upgrade to Tier III standards planned for completion in 2026.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cooling</strong></p>
+<table>
+<thead>
+<tr>
+<th>FEATURE</th>
+<th>DESCRIPTION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cooling system</td>
+<td>Air cooling system composed of 7 CDZ units with water-based technology (chilled water) and liquid cooling capabilities.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Security</strong></p>
+<table>
+<thead>
+<tr>
+<th>CATEGORY</th>
+<th>FEATURE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Physical Security</td>
+<td>Perimeter walls.</td>
+</tr>
+<tr>
+<td></td>
+<td>Reception area.</td>
+</tr>
+<tr>
+<td>Access Control</td>
+<td>Fingerprint or badge-based access control.</td>
+</tr>
+<tr>
+<td>Monitoring &amp; Surveillance</td>
+<td>Internal VDS system protecting the data center.</td>
+</tr>
+<tr>
+<td></td>
+<td>Internal armed surveillance service operating 24x7.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fire Prevention System</strong></p>
+<table>
+<thead>
+<tr>
+<th>FEATURE</th>
+<th>DESCRIPTION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fire suppression system</td>
+<td>Gas-based extinguishing system with NOVEC 1230 agent.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="the-region-c-data-centers">The Region C Data Centers</h4>
+<p><a id="RM1"></a></p>
+<h5 id="dc-rm-1-rome">DC RM 1 Rome</h5>
+<p><strong>General Specifications</strong></p>
+<table>
+<thead>
+<tr>
+<th>PARAMETER</th>
+<th>VALUE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total surface area</td>
+<td>10,730 m²</td>
+</tr>
+<tr>
+<td>Data hall surface area</td>
+<td>3,120 m²</td>
+</tr>
+<tr>
+<td>Number of independent data rooms</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Floors hosting data halls</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Seismic risk profile</td>
+<td>Secure location</td>
+</tr>
+<tr>
+<td>Hydro-geological risk profile</td>
+<td>Secure location</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Building</strong></p>
+<table>
+<thead>
+<tr>
+<th>PARAMETER</th>
+<th>VALUE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data hall height</td>
+<td>3.5 m</td>
+</tr>
+<tr>
+<td>Upper plenum height</td>
+<td>1.4 m</td>
+</tr>
+<tr>
+<td>Lower plenum height</td>
+<td>1.95 m</td>
+</tr>
+<tr>
+<td>Raised floor load capacity</td>
+<td>2,000 kg/m² (distributed load); 1,000 kg/m² (concentrated load)</td>
+</tr>
+<tr>
+<td>External firewalls</td>
+<td>REI 240</td>
+</tr>
+<tr>
+<td>Internal firewalls</td>
+<td>REI 120</td>
+</tr>
+<tr>
+<td>Insulation system</td>
+<td>Double insulation with defrost system</td>
+</tr>
+<tr>
+<td>Loading bays</td>
+<td>Double loading bay</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Certifications &amp; Compliance</strong></p>
+<table>
+<thead>
+<tr>
+<th>CERTIFICATION</th>
+<th>DESCRIPTION</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ANSI/TIA 942-C-2024 Rating 4</td>
+<td>Formerly Tier IV</td>
+</tr>
+<tr>
+<td>ISO 9001</td>
+<td>Quality of services offered</td>
+</tr>
+<tr>
+<td>ISO 14001</td>
+<td>Environmental management system</td>
+</tr>
+<tr>
+<td>ISO 22237</td>
+<td>Data Center Lifecycle Management</td>
+</tr>
+<tr>
+<td>ISO 27001</td>
+<td>Information security management</td>
+</tr>
+<tr>
+<td>ISO 45001</td>
+<td>Workplace health and safety management system</td>
+</tr>
+<tr>
+<td>ISO 22301</td>
+<td>Business continuity management system</td>
+</tr>
+<tr>
+<td>ISO 20000-1</td>
+<td>IT service management</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Connectivity</strong></p>
+<table>
+<thead>
+<tr>
+<th>CATEGORY</th>
+<th>FEATURE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Infrastructure</td>
+<td>6 Points of Entrance (PoE)</td>
+</tr>
+<tr>
+<td></td>
+<td>2 Entrance Rooms</td>
+</tr>
+<tr>
+<td></td>
+<td>2 Main Distribution Areas (MDA)</td>
+</tr>
+<tr>
+<td>Services</td>
+<td>Carrier-neutral data center</td>
+</tr>
+<tr>
+<td></td>
+<td>Provision of managed connectivity</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Energy</strong></p>
+<table>
+<thead>
+<tr>
+<th>PARAMETER</th>
+<th>VALUE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total IT power</td>
+<td>6 MW IT (2N redundant)</td>
+</tr>
+<tr>
+<td>UPS redundancy</td>
+<td>2N+1</td>
+</tr>
+<tr>
+<td>UPS type</td>
+<td>Double-conversion static</td>
+</tr>
+<tr>
+<td>Individual UPS power</td>
+<td>500 kVA</td>
+</tr>
+<tr>
+<td>UPS runtime</td>
+<td>15 minutes at full load in emergency conditions; 30 minutes in standard conditions</td>
+</tr>
+<tr>
+<td>Generator redundancy</td>
+<td>2N</td>
+</tr>
+<tr>
+<td>Generator type</td>
+<td>Diesel generator units</td>
+</tr>
+<tr>
+<td>Full-load autonomy</td>
+<td>24 hours in emergency conditions; 48 hours in standard conditions; fuel refill within 12 hours</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cooling</strong></p>
+<table>
+<thead>
+<tr>
+<th>PARAMETER</th>
+<th>VALUE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cooling type</td>
+<td>Chilled water, water-to-air system</td>
+</tr>
+<tr>
+<td>Normal operating mode</td>
+<td>Air/water chiller with indirect free cooling</td>
+</tr>
+<tr>
+<td>Chiller redundancy</td>
+<td>2N</td>
+</tr>
+<tr>
+<td>CRAH redundancy</td>
+<td>2N</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Security</strong></p>
+<table>
+<thead>
+<tr>
+<th>CATEGORY</th>
+<th>FEATURE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Physical Security</td>
+<td>CCTV</td>
+</tr>
+<tr>
+<td></td>
+<td>24x7x365 on-site security</td>
+</tr>
+<tr>
+<td></td>
+<td>Separate parking areas for employees and visitors</td>
+</tr>
+<tr>
+<td></td>
+<td>Vehicle bollards</td>
+</tr>
+<tr>
+<td></td>
+<td>Separate entrance gates for visitors and goods</td>
+</tr>
+<tr>
+<td></td>
+<td>Mantrap for visitors and goods with anti-tailgating protection</td>
+</tr>
+<tr>
+<td>Operations Centers</td>
+<td>Network Operations Center (NOC) 24x7x365</td>
+</tr>
+<tr>
+<td></td>
+<td>Security Operations Center (SOC) 24x7x365</td>
+</tr>
+<tr>
+<td></td>
+<td>Facility Operations Center (FOC) 24x7x365</td>
+</tr>
+<tr>
+<td>Facility Management</td>
+<td>Building Management System (BMS)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fire Prevention System</strong></p>
+<table>
+<thead>
+<tr>
+<th>CATEGORY</th>
+<th>FEATURE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fire Suppression</td>
+<td>Inert gas extinguishing system (IG-541)</td>
+</tr>
+<tr>
+<td></td>
+<td>Redundancy of extinguishing cylinders: 2N</td>
+</tr>
+<tr>
+<td>Air Management</td>
+<td>Air exchange rate: 2 volumes/hour</td>
+</tr>
+<tr>
+<td>Detection &amp; Protection</td>
+<td>Highly sensitive smoke detection system</td>
+</tr>
+<tr>
+<td></td>
+<td>Underfloor liquid loss detection system</td>
+</tr>
+<tr>
+<td></td>
+<td>Fire detection and extinguishing system in each individual module</td>
+</tr>
+<tr>
+<td></td>
+<td>Standalone fire protection system for every generator unit</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.top", "search.highlight", "search.suggest"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../assets/js/toc.js"></script>
+      
+        <script src="../assets/js/language-switcher.js"></script>
+      
+    
+  </body>
+</html>

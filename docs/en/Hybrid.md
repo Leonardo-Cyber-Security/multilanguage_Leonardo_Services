@@ -58,8 +58,9 @@ The following table lists the services included in the *Hybrid* category.
 
 #### Services Description
 
+
 The Edge Location Service provides a localized computing platform delivered across distributed edge locations, designed to offer low-latency processing, high availability, and centralized management.  
-Built on Proxmox Virtual Environment as the core virtualization layer and integrated with a Leonardo Secure Cloud Management Platform (SCMP) for orchestration, automation, and governance, the service enables customers to deploy, manage, and scale applications and workloads directly at the edge, close to the point of data generation or consumption.  
+The virtualization layer uses Proxmox Virtual Environment (Proxmox VE) and SUSE Virtualization integrated with Rancher Suite, according to the deployed configuration. Integrated with a Leonardo Movincloud for orchestration, automation, and governance, the service enables customers to deploy, manage, and scale applications and workloads directly at the edge, close to the point of data generation or consumption.  
 The edge infrastructure operates as an extension of the corporate or hybrid cloud environment, maintaining consistent operational standards, security policies, and automation capabilities.
 
 The service is sized in host unit. A single unit is composed by 3 Hosts, with the following settings: 2x 24 Core CPU - 512 GB RAM - 32 TB SSD.
@@ -74,14 +75,14 @@ The main functional capabilities of the service are:
 | *Multi-tenant Resource Management* | • Logical segmentation of resources across tenants and business units.<br>• Quota-based allocation of CPU, memory, storage, and network resources.<br>• Role-based access control with differentiated permissions. |
 | *Automation & Orchestration* | • Automated provisioning of virtual machines, containers, and PaaS components.<br>• Standardized deployment workflows.<br>• End-to-end lifecycle management, including creation, updates, and decommissioning of workloads. |
 | *Governance & Security* | • Integration with Identity & Access Management (IAM) systems.<br>• Enforcement of security and compliance policies.<br>• Centralized logging, audit trails, and continuous monitoring. |
-| *High Availability & Resilience* | • Proxmox high-availability clustering with automated failover.<br>• Fault isolation and infrastructure resilience.<br>• Integrated backup and restore capabilities. |
+| *High Availability & Resilience* | • High-availability clustering and automated failover through the capabilities of Proxmox VE or SUSE Virtualization integrated with Rancher Suite, according to the deployed configuration.<br>• Fault isolation and infrastructure resilience.<br>• Integrated backup and restore capabilities. |
 
 The Architectural components are: 
 
 | ARCHITECTURAL COMPONENT | DESCRIPTION |
 |----------|----------|
-| *Edge Compute Layer (Proxmox VE)* | • KVM hypervisor and LXC container virtualization.<br>• Proxmox clusters with distributed resource management.<br>• Local or distributed storage through Ceph, ZFS, or shared storage systems.<br>• Virtual networking based on bridges, VLANs, and SDN capabilities. |
-| *Secure Cloud Management Platform (SCMP)* | • Central orchestration system for managing distributed edge locations.<br>• Self-service portal for tenants and administrators.<br>• Policy engine for governance, permissions, and compliance enforcement.<br>• Monitoring, metering, and alerting capabilities.<br>• APIs for integration with external systems such as CI/CD, ITSM, and ERP platforms. |
+| *Edge Compute Layer (Proxmox VE / SUSE Virtualization + Rancher Suite)* |  • Proxmox VE provides KVM-based virtual machines and LXC containers.<br>• SUSE Virtualization provides Kubernetes- and KubeVirt-based virtualization, integrated with Rancher Suite.<br>• Clustered resource management through the capabilities of the deployed platform.<br>• Local or distributed storage using the technologies supported by the deployed platform; Proxmox-based configurations can use Ceph, ZFS, or shared storage.<br>• Virtual networking and segmentation through the capabilities of the deployed platform, including bridges, VLANs, and SDN in Proxmox-based configurations. |
+| *Movincloud Platform - Secure Cloud Management Platform* | • Central orchestration system for managing distributed edge locations.<br>• Self-service portal for tenants and administrators.<br>• Policy engine for governance, permissions, and compliance enforcement.<br>• Monitoring, metering, and alerting capabilities.<br>• APIs for integration with external systems such as CI/CD, ITSM, and ERP platforms. |
 | *Networking & Connectivity* | • Secure connectivity between edge locations and datacenters through VPN, SD-WAN, or MPLS.<br>• Network segmentation through virtualization technologies.<br>• Support for public and private workload addressing. |
 | *Integration with Enterprise Systems* | • Integration with corporate authentication systems such as LDAP, Active Directory, and SSO.<br>• Optional integration with Kubernetes for container-native workloads.<br>• Interoperability with public cloud platforms as part of a hybrid cloud model. |
 

@@ -939,6 +939,8 @@ Below is the list of services belonging to the Artificial Intelligence (AI) fami
 
 The **AI Platform** provides a PaaS platform with ready-to-use capabilities for AI-based processing of audio, video, images, and text, together with tools for AI model training and deployment and advanced *Generative AI* services, including *AI Search with Agentic RAG* and *Small Language Models (SLMs)*.
 
+[![AI Platform overview](assets/images/extract/media/AI_engine.png)](assets/images/extract/media/AI_engine.png)
+
 The platform also provides *managed GPU resources* to accelerate AI and Machine Learning workloads, delivering enterprise-grade performance, scalability, security, and governance.
 
 The platform consists of a set of *modular PaaS services* that can be subscribed individually or combined according to specific business and project requirements. The main services are listed in the table below.

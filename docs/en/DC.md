@@ -2,27 +2,22 @@
 
 ## General architecture
 
-The Cloud Services described in the relevant categories are hosted within 9 Data Centers distributed throughout Italy and spread across 3 Regions (A, B, and C), each redundant with three highly reliable Availability Zones.
+The Cloud Services described in the relevant categories are hosted in three Data Centers located in Italy and organized into three geographically distributed Regions: A, B, and C. Each Region includes one Data Center, as illustrated in the following architecture diagram.
 
-[![Data Center Architecture and Interconnection](assets/images/extract/media/DC_design.png)](assets/images/extract/media/DC_design.png)
+[![Data Center Architecture and Interconnection](assets/images/extract/media/DC_design.png)](assets/images/extract/media/DC_design_light.png)
 
-The infrastructure configuration is fully redundant thanks to the division of each of the three Regions, whose maximum distance exceeds 400 km.
-Each Region is composed of three Availability Zones (AZs), three Data Centers configured for business continuity, separated as the crow flies by tens of kilometers.
+Each Region currently consists of an Availability Zone (AZ) with a Data Center configured for business continuity. We are working to expand each Region to three AZs, each with three Data Centers, separated as the crow flies by tens of kilometers.
 
-Specifically, the following table shows the DC association for each region:
+Specifically, the following table shows the currently DC association for each region:
 
 | Region   | List of Data Centers |
 | -------- | ----------- |
 | Region A | [DC MI 1 Bergamo](#MI1) |
-| Region A | [DC MI 2 Basiglio](#MI2) |
-| Region A | [DC MI 3 Siziano](#MI3) |
 | Region B | [DC GE 1 Fiumara](#GE1) |
-| Region B | [DC GE 2 Puccini](#GE2) |
-| Region B | [DC GE 3 Bisagno](#GE3) |
 | Region C | [DC RM 1 Rome](#RM1) |
-| Region C | [DC RM 2 Acilia](#RM2) |
-| Region C | [DC RM 3 Pomezia](#RM3) |
 <figcaption>Nomenclature of DCs for each Region</figcaption>
+
+The three Regions are interconnected through dedicated interregional backbones using IP/MPLS transport. As shown in the diagram, redundant bidirectional links connect Region A with Region B and Region A with Region C, supporting communication between the regional infrastructures.
 
 The following table summarizes the approximate geographical distances between the three Regions hosting the platform infrastructure:
 
@@ -32,42 +27,13 @@ The following table summarizes the approximate geographical distances between th
 | Region A | Region C | > 400 km |
 | Region B | Region C | > 500 km |
 
-The following table summarizes the approximate distances between the Data Centers located within Region A:
+Each Data Center provides the technical infrastructure required to host cloud workloads, including power supply, cooling, connectivity, physical security, and monitoring systems. Site-specific characteristics and certifications are described in the technical specifications below.
 
-| DATA CENTER | DATA CENTER | DISTANCE |
-|----------|----------|----------|
-| DC MI 1 Bergamo | DC MI 2 Basiglio | ~53 km |
-| DC MI 1 Bergamo | DC MI 3 Siziano | ~54 km |
-| DC MI 2 Basiglio | DC MI 3 Siziano | ~10 km |
+Within each Data Center, infrastructure redundancy and High Availability mechanisms support local service continuity according to the deployed configuration. Geographic resilience and Disaster Recovery/Business Continuity (DR/BC) scenarios rely on the distribution of resources and the recovery arrangements configured across Regions.
 
-The following table summarizes the approximate distances between the Data Centers located within Region B:
+Data replication and workload recovery are implemented according to the architecture and supported capabilities of the selected services, taking into account interregional connectivity and service-specific continuity requirements.
 
-| DATA CENTER | DATA CENTER | DISTANCE |
-|----------|----------|----------|
-| DC GE 1 Fiumara | DC GE 2 Puccini | ~10 km |
-| DC GE 1 Fiumara | DC GE 3 Bisagno | ~15 km |
-| DC GE 2 Puccini | DC GE 3 Bisagno | ~15 km |
-
-The following table summarizes the approximate distances between the Data Centers located within Region C:
-
-| DATA CENTER | DATA CENTER | DISTANCE |
-|----------|----------|----------|
-| DC RM 1 Rome | DC RM 2 Acilia | ~30 km |
-| DC RM 1 Rome | DC RM 3 Pomezia | ~30 km |
-| DC RM 2 Acilia | DC RM 3 Pomezia | ~15 km |
-
-All data centers are equipped with all the technical and technological infrastructure necessary to ensure the highest quality standards in terms of reliability, availability, and physical security.
-
-The three Availability Zones are interconnected via a dedicated regional backbone, which guarantees complete redundancy, negligible latency, and priority connectivity, logically characterizing the Regions as a single virtual Data Center (Software Defined Data Center).
-
-The Regions are also interconnected via dedicated and reserved interregional backbones with IP/MPLS network transmission, enabling a flexible, software-defined logical network architecture, ensuring the mobility of application loads and the inherent high reliability of Cloud solutions.
-Within an Availability Zone, workloads are transparently distributed, and the HA (High Availability) configuration enables infrastructure service continuity (Business Continuity) between the three Data Centers in the same Region.
-
-The Cloud platform enables resilient data distribution across the three Availability Zones of each Region through enterprise-grade Storage Arrays deployed in a tri-site configuration, ensuring continuous synchronous/asynchronous replication.
-
-The Leonardo Secure Cloud Management Platform standardizes service delivery across all Regions by exposing a unified API framework and a single management portal. This guarantees homogeneous provisioning, automation, monitoring, and failover operations, enabling consistent DR/BC plan design and execution regardless of workload placement.
-
-The regional backbone interconnecting the three AZs supports high-throughput, low-latency replication, enabling transparent workload reactivation within any AZ or across Regions. Organizations can independently orchestrate DR/BC scenarios leveraging the platform’s native redundancy, standardized control interfaces, and storage-tier replication capabilities.
+The Leonardo Movincloud platform standardizes service delivery across all Regions by exposing a unified API framework and a single management portal. This guarantees homogeneous provisioning, automation, monitoring, and failover operations, enabling consistent DR/BC plan design and execution regardless of workload placement.
 
 ## Network description
 
@@ -236,185 +202,6 @@ This section lists the technical specifications for each Data Center.
 | Module-level protection | Dedicated fire detection and extinguishing system for each module |
 | Generator protection | Standalone fire detection and extinguishing system for each generator unit |
 
-<a id="MI2"></a>
-
-##### DC MI 2 Basiglio
-
-**General Specifications**
-
-| PARAMETER | VALUE |
-|----------|----------|
-| Colocation space | 2,380 m² |
-| Global uptime average | >99.999% |
-| Energy source | 100% renewable energy |
-
-**Building**
-
-| PARAMETER | VALUE |
-|----------|----------|
-| Building type | 4-floor concrete structure |
-| Floor type | Raised floor |
-| Floor load capacity | 1,500 kg/m² |
-| Parking | Adjacent to building (free) |
-| Seismic design | Low seismic category |
-| Flood zone | Not applicable |
-
-**Certifications & Compliance**
-
-| CATEGORY | CERTIFICATION |
-|----------|----------|
-| ISO Standards | ISO 9001 |
-| | ISO 22301 |
-| | ISO 27001 |
-| | ISO 45001 |
-| | ISO 14001 |
-| | ISO 50001 |
-| Other Certifications | Cyber Essentials |
-| | PCI DSS |
-| | SOC 1 Type II |
-| | SOC 2 Type II |
-| | EU Code of Conduct |
-
-**Connectivity**
-
-| FEATURE | DESCRIPTION |
-|----------|----------|
-| Carrier ecosystem | Access to 30+ carriers across the Milan metro ecosystem |
-| Internet exchange connectivity | Direct peering through Equinix Internet Exchange™ |
-| Cloud interconnection | Direct connectivity via Equinix Fabric® to distributed digital infrastructure |
-| Regional interconnections | Access to MIX, TOP-IX and other interconnections at Via Caldera, Milan |
-
-**Energy**
-
-| PARAMETER | VALUE |
-|----------|----------|
-| Utility feeders | 1 × 3 MVA electrical feed |
-| PS configuration | N+N |
-| UPS redundancy | N+1 |
-| Standby power configuration | 2 × 1,900 kVA diesel generators (mechanical load); 4 × 1,400 kVA diesel generators (IT load) |
-| Standby power redundancy | N+N |
-| Power density | 1.0–7.0 kVA per cabinet |
-
-**Cooling**
-
-| PARAMETER | VALUE |
-|----------|----------|
-| Cooling configuration | Chilled water system |
-| Cooling redundancy | N+1 |
-
-**Security**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| Physical Security | Mantrap entry |
-| | Proximity access card + PIN |
-| Human Security | 24/7 on-site security officers |
-| Electronic Security | PIN and card readers |
-| | Optional biometric readers for customer cages |
-| | CCTV with 7-day video retention |
-| | Motion detection |
-
-**Fire Prevention System**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| Detection | VESDA |
-| | HSSD (High Sensitivity Smoke Detection) |
-| | Visual and audio alarms |
-| | Double-knock activation |
-| Suppression Agents | Novec |
-| | FM200 |
-| | Argon |
-
-<a id="MI3"></a>
-
-##### DC MI 3 Siziano
-
-**General Specifications**
-
-| PARAMETER | VALUE |
-|----------|----------|
-| Campus location | Siziano (PV), hosting all CoreTech hosting and cloud infrastructures |
-| Campus surface area | 100,000 m² |
-| Building footprint | 42,000 m² |
-| Data center standard | Tier IV multi-tenant data center |
-| Availability target | 100% Power & Cooling guaranteed uptime |
-| Energy efficiency | Advanced cooling and climatization technologies |
-
-**Building**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| Structural Design | Constructed according to NTC anti-seismic regulations (D.M. 14/01/2008) |
-| | Double roof resistant to winds up to 280 km/h |
-| | Intumescent-coated metal structure for fire resistance |
-| | Perimeter walls of the technical area built to REI120 standards |
-| Flood Mitigation | 3 m-high perimeter wall, waterproofed up to 1.5 m |
-| | Building elevation +1 m above primary urban level |
-| | Rain-water balance basin for extreme weather events |
-| Cooling Infrastructure | No water pipes inside the data center (air-based cooling) |
-| Innovation | Infrastructure benefits from 218 patented technologies (granted or pending) |
-
-**Certifications & Compliance**
-
-| CERTIFICATION | DESCRIPTION |
-|----------|----------|
-| ISO 9001:2015 | Quality Management |
-| ISO 14001:2015 | Environmental Management |
-| OHSAS 18001 | Health & Safety Management |
-| ISO 27001:2013 | Information Security Management |
-| ISO 50001:2011 | Energy Management |
-| ANSI/TIA-942-B:2017 | Rating 4 (Tier IV) |
-
-**Connectivity**
-
-| FEATURE | DESCRIPTION |
-|----------|----------|
-| Fiber infrastructure | 100 fiber pairs with diversified routes in a multi-carrier configuration provide connectivity to each data hall. |
-| Structured cabling | Fiber, copper, and electrical cabling run through dedicated overhead trays. |
-
-**Energy**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| Power Supply | Campus powered by a redundant 132 kV high-voltage line supporting up to 40 MW at full capacity. |
-| UPS Architecture | Tri-redundant UPS system ensuring 100% availability. |
-| Electrical Architecture | Engineered for Tier IV “system + system” (2N+1) requirements. |
-| | Two completely independent electrical systems. |
-| | Each capable of supporting the full facility load. |
-| | Independent UPS, Bypass Modules, PDUs, and RPPs. |
-| Rack Power Distribution | Dual power feeds (Feed A + Feed B) supplied from separate electrical systems. |
-
-**Cooling**
-
-| FEATURE | DESCRIPTION |
-|----------|----------|
-| Cooling system | Modular AHUs (Air Handling Units). |
-| Cooling technology | Indirect evaporative cooling with air-to-air heat exchangers cooled by external water systems. |
-| Energy efficiency | Designed to achieve an estimated PUE lower than 1.4. |
-| Resilience | Steel infrastructure under the T-SCIF acts as a thermal flywheel to increase resilience. |
-
-**Security**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| Physical Security | Multilevel badge and numeric code access control. |
-| | 24x7x365 security personnel and anti-intrusion systems. |
-| | CCTV video surveillance with privacy-compliant digital archiving. |
-| Data Hall Security | 4 data halls (expandable to 6), supporting up to 1,056 racks per hall. |
-| | Racks organized into T-SCIF islands (Thermal Separate Compartment in Facility). |
-| | Complete separation of hot and cold airflows. |
-| | Cage-protected environment. |
-| | Maximized density and thermal efficiency. |
-
-**Fire Prevention System**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| Fire Protection | Intumescent paint on metal structures. |
-| | REI120 fire-resistant perimeter walls around technical areas. |
-| | Fire-resistant compartmentalization as part of the electrical and environmental risk-mitigation strategy. |
-
 #### The Region B Data Centers 
 
 <a id="GE1"></a>
@@ -472,121 +259,6 @@ This section lists the technical specifications for each Data Center.
 | FEATURE | DESCRIPTION |
 |----------|----------|
 | Fire suppression system | Gas-based extinguishing system with NOVEC 1230 agent. |
-
-<a id="GE2"></a>
-
-##### DC GE 2 Puccini
-
-**Building**
-
-| PARAMETER | VALUE |
-|----------|----------|
-| Data center design | Built according to Tier III design principles. |
-
-**Certifications & Compliance**
-
-| CERTIFICATION | DESCRIPTION |
-|----------|----------|
-| ISO 27001 | Information Security Management |
-
-**Connectivity**
-
-| FEATURE | DESCRIPTION |
-|----------|----------|
-| Redundant dark fiber connectivity | Two redundant dark fiber links (100 + 100 Gbps) between GE1 and GE2. |
-
-**Energy**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| General Characteristics | Dual power branches (A and B). |
-| | Maximum supported IT load: 340 kW, depending on installed cooling units. |
-| Branch A | Data Center Branch "A" Distribution Cabinet. |
-| | 1 × 1000 kW transformer. |
-| | 1 LV main panel. |
-| | Equivalent earthing system connected to the main earthing system. |
-| | 1 × 576 kW Milantractor generator. |
-| | 1 UPS consisting of 1 × 500 kW Piller rotary unit. |
-| Branch B | Data Center Branch "B" Distribution Cabinet. |
-| | 1 × 1000 kW transformer. |
-| | 1 LV main panel. |
-| | Equivalent earthing system connected to the main earthing system. |
-| | 1 × 500 kW Perkins generator. |
-| | 1 × 576 kW Spark generator dedicated to air conditioning. |
-| | 1 UPS consisting of 1 × 500 kW Piller rotary unit. |
-
-**Cooling**
-
-| FEATURE | DESCRIPTION |
-|----------|----------|
-| Cooling system | Air cooling system composed of 6 CDZ units with mixed water-based (chilled water) and gas cooling technology. |
-
-**Security**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| Physical Security | Perimeter walls. |
-| | Reception area. |
-| Access Control | Fingerprint or badge-based access control. |
-| Monitoring & Surveillance | Internal VDS system protecting the data center. |
-| | Internal armed surveillance service operating 24x7. |
-
-**Fire Prevention System**
-
-| FEATURE | DESCRIPTION |
-|----------|----------|
-| Fire suppression system | Water mist extinguishing system. |
-
-<a id="GE3"></a>
-
-##### DC GE 3 Bisagno
-
-**General Specifications**
-
-| PARAMETER | VALUE |
-|----------|----------|
-| Submarine cable landing | Landing point for Blue and Raman submarine cable systems. |
-| BlueMed system | Connectivity branches between Italy, Africa, Europe, and the Middle East. |
-| Future expansion | Infrastructure designed to support up to six additional submarine cable systems through the Genoa Landing Platform. |
-
-**Certifications & Compliance**
-
-| CATEGORY | CERTIFICATION |
-|----------|----------|
-| ISO Certifications | ISO 9001 |
-| | ISO 14001 |
-| | ISO 45001 |
-| | ISO 27001 |
-
-**Connectivity**
-
-| FEATURE | DESCRIPTION |
-|----------|----------|
-| IP Transit Services | Active IP node providing IP transit services integrated with Sparkle's global Tier-1 Seabone backbone. |
-| Submarine Cable Systems | Supports or is planned to support multiple undersea cable systems, including BlueMed, Blue & Raman, and Unitirreno. |
-| Interconnection & Peering | Access to local Internet Exchange ecosystems and peering services, aligned with the Ge-DIX Internet Exchange. |
-
-**Energy**
-
-| PARAMETER | VALUE |
-|----------|----------|
-| Installed power | 4.7 MW |
-| Sustainability approach | Infrastructure designed with a strong focus on environmental sustainability. |
-
-**Cooling**
-
-| FEATURE | DESCRIPTION |
-|----------|----------|
-| Cooling technology | Advanced cooling systems, including environmentally sustainable ("green") cooling techniques. |
-| Energy storage | Lithium-ion battery systems. |
-
-**Security**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| Digital Security | Security management aligned with ISO 27001 standards. |
-| Security Services | DDoS protection services. |
-| | Virtual NAP capabilities. |
 
 #### The Region C Data Centers 
 
@@ -688,148 +360,3 @@ This section lists the technical specifications for each Data Center.
 | | Underfloor liquid loss detection system |
 | | Fire detection and extinguishing system in each individual module |
 | | Standalone fire protection system for every generator unit |
-
-<a id="RM2"></a>
-
-##### DC RM 2 Acilia
-
-**General Specifications**
-
-| PARAMETER | VALUE |
-|----------|----------|
-| Total surface area | 8,000 m² |
-| Electrical infrastructure | Powered by two separate medium-voltage lines, each supplied by a distinct ACEA substation, ensuring electrical redundancy. |
-
-**Certifications & Compliance**
-
-| CATEGORY | CERTIFICATION / STANDARD |
-|----------|----------|
-| Data Center Certification | Tier IV |
-| | ANSI/TIA-942 Rating 4 |
-| Management Standards | ISO 50001 (Energy Management) |
-| | ISO 14001 (Environmental Management) |
-| | ISO 27001 (Information Security Management) |
-| | ISO 20000-1 (IT Service Management) |
-| | ISO 22301 (Business Continuity Management) |
-| | ISO 9001 (Quality Management) |
-| Energy Efficiency | European Data Center Code of Conduct |
-
-**Connectivity**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| Fiber Connectivity | Dual-ring fiber connectivity through two distinct Points of Entry (POEs) connected to Rome-based optical backbone POPs. |
-| Campus Distribution | Physically separated fiber paths between POEs and meet-me rooms/data halls. |
-| Availability Zone Interconnection | Three Availability Zones interconnected through high-capacity DWDM links with proprietary backbone infrastructure for redundancy and low latency. |
-
-**Energy**
-
-| FEATURE | DESCRIPTION |
-|----------|----------|
-| Renewable energy | Powered by 100% renewable energy. |
-| Photovoltaic system | On-site photovoltaic installation with a capacity of up to 75 kW. |
-| Energy management | Real-time monitoring of electrical and thermal parameters to support predictive maintenance and energy efficiency optimization. |
-
-**Cooling**
-
-| FEATURE | DESCRIPTION |
-|----------|----------|
-| Cooling architecture | Air distribution through raised-floor systems with return air collected via alternating ceiling plenums. |
-| Free cooling | Utilizes external air when environmental conditions allow, reducing mechanical refrigeration requirements. |
-| Geothermal heat exchangers | Ground-based dispersers used for heat rejection from chillers when required. |
-| Environmental monitoring | Building Management System (BMS) continuously monitors temperature, humidity, and airflow to optimize cooling operations. |
-
-**Security**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| Physical Security | External and internal fencing with anti-climb perimeter protection. |
-| | Armed security guard presence. |
-| | Site-wide CCTV surveillance. |
-| | Pedestrian access controlled through mantraps and security turnstiles. |
-| | Intrusion detection systems with perimeter alarms. |
-| | Blast-resistant and reinforced windows. |
-| | Internal security patrols and rounds. |
-| Access Control | Access to data halls through security airlocks (bussole) with dual badge-based authentication. |
-| Cyber Security | Continuous monitoring by a Security Operations Center (SOC). |
-| Compliance & Governance | Compliance with Technical Security Measures (MTMS) covering logical segmentation, risk management, and protection controls. |
-
-**Fire Prevention System**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| Detection | Very Early Smoke Detection Apparatus (VESDA) or equivalent high-sensitivity smoke detection systems. |
-| Fire Suppression | 3M Novec 1230 extinguishing agent, electrically non-conductive and designed to absorb heat and inhibit combustion. |
-| Redundancy | Fire suppression system designed with 2N redundancy to ensure full reliability and operational continuity. |
-
-<a id="RM3"></a>
-
-##### DC RM 3 Pomezia
-
-**General Specifications**
-
-| PARAMETER | VALUE |
-|----------|----------|
-| Campus surface area | Approximately 51,000 m² |
-| Infrastructure layout | 13 system rooms and 6 telecom rooms |
-
-**Building**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| Structural Design | The PISP building is elevated and equipped with a 0.9 m raised floor to provide enhanced protection against flooding events. |
-| Power Infrastructure | Power supplied through two independent 20 kV medium-voltage lines connected to an ACEA substation. |
-| Electrical Distribution | Primary distribution designed with N+1 redundancy. |
-| | Secondary distribution designed with A+B (or N+1) architecture and dual radial paths. |
-
-**Certifications & Compliance**
-
-| CERTIFICATION | DESCRIPTION |
-|----------|----------|
-| Uptime Institute Tier III | Data center design and operational standard |
-| ANSI/TIA-942 Rating 3 | Facility design certification |
-| ISO 50001 | Energy Management |
-| ISO 14001 | Environmental Management |
-| ISO 9001 | Quality Management |
-| ISO 27001 | Information Security Management |
-| ISO 22301 | Business Continuity Management |
-
-**Connectivity**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| Network Connectivity | Connected through a dual-fiber ring with two independent paths linking the facility to the main ISP core network via Rome-based POPs. |
-| Campus Infrastructure | Physically separated fiber routes between Points of Entry (POEs), meet-me rooms, and system rooms to ensure redundancy and resilience. |
-
-**Energy**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| Electrical Supply | Redundant 20 kV medium-voltage power lines ensuring high availability. |
-| Backup Power | Two diesel generators and two DRUPS (UPS + generator combination units). |
-| Fuel Storage | Two double-walled 15,000-liter diesel tanks equipped with leak detection systems and reserved for emergency use. |
-| Sustainability | Infrastructure aligned with green energy standards and sustainability objectives. |
-
-**Cooling**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| Cooling Architecture | Dual-loop refrigerant circulation system with two independent cooling loops. |
-| Chiller Infrastructure | Redundant rooftop chillers configured in N+1 mode to ensure uninterrupted thermal rejection. |
-| Precision Cooling | Approximately 120 air-conditioning units installed within the system rooms to manage localized heat loads. |
-
-**Security**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| Physical Security | Multi-layered security architecture including perimeter protection, intrusion detection, surveillance, and access control systems. |
-| Access Control | Security airlocks (mantraps) and badge-based authentication required for access to sensitive areas. |
-| Cyber Security | Continuous monitoring, threat detection, and incident response managed through a Security Operations Center (SOC). |
-
-**Fire Prevention System**
-
-| CATEGORY | FEATURE |
-|----------|----------|
-| Detection | Very Early Smoke Detection systems required by the MTMS security framework for rapid fire risk identification. |
-| Fire Suppression | Clean-agent fire suppression technologies suitable for data center environments and sensitive IT equipment. |
-| Resilience | Fire protection architecture designed with redundancy in accordance with high-availability and business continuity requirements. |

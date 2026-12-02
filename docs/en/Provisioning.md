@@ -58,7 +58,7 @@ Depending on the type of service selected, the steps for provisioning change; th
 
 ### "Standard" Services
 
-Click the "Subscribe" button corresponding to a "standard" service. The user will be redirected to step 1 of the service creation page, and all instantiable versions of the service by SCMP will be displayed. In particular, various blocks will be shown, each with a list of configurations:
+Click the "Subscribe" button corresponding to a "standard" service. The user will be redirected to step 1 of the service creation page, and all instantiable versions of the service by Movincloud will be displayed. In particular, various blocks will be shown, each with a list of configurations:
 
 - Name and version of the service that will be instantiated.
 - Name and version of the operating system that will be installed on the machine.
@@ -148,6 +148,6 @@ At the bottom right, click the "Apply" button. After clicking the "Apply" button
 
 Subsequently, from the "Dashboard" page, the user notes that the modification was successful.
 
-It is also possible to modify a failed provisioning for other elements managed by SCMP.
+It is also possible to modify a failed provisioning for other elements managed by Movincloud.
 
 [![Provisioning summary and quote table](assets/images/extract/media/image330.png)](assets/images/extract/media/image330.png)

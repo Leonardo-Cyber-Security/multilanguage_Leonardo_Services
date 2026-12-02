@@ -63,8 +63,9 @@ These services, deveoloped by Leonardo, enable the provision of Private virtual 
 
 Data from physical resources is encrypted and kept secure throughout all phases of use (at rest, in transit, and in use), leveraging the Confidential Computing paradigm.  
 
-The Private IaaS (Confidential) services are based on the use of the Proxmox virtualizer, which allows the provision of IaaS services with confidential computing capabilities.  
-Depending on the pool of computing resources required for each individual Organization, the most suitable service from the four available types can be selected:
+he Private IaaS (Confidential) services use Proxmox Virtual Environment (Proxmox VE) and SUSE Virtualization integrated with Rancher Suite as virtualization platforms, according to the deployed configuration. Confidential Computing protection is provided through the hardware and software configuration adopted for the service.
+
+Depending on the pool of computing resources required for each individual organization, the most suitable service from the four available types can be selected:
 
 | Type                   | Contained Elements                                |
 | -----------------------| ------------------------------------------------- |
@@ -107,7 +108,7 @@ The services offer the following advantages:
 These services, deveoloped by Leonardo, enable organizations or individuals to deploy and manage Virtual Machines (VMs) without the need to maintain their own physical servers. 
 They provide users with virtualized computing resources—such as CPU, memory, storage, and networking—hosted on a managed and shared physical infrastructure.  
 
-The services are implemented using the Proxmox virtualizer, with a customized version offering Confidential Computing capabilities. Each user operates in a logically isolated environment, sharing the underlying hardware with other tenants. Data from physical resources is encrypted and kept secure during all phases of use (at rest, in transit, and in use), leveraging the Confidential Computing paradigm.  
+The services use Proxmox Virtual Environment (Proxmox VE) and SUSE Virtualization integrated with Rancher Suite, according to the deployed configuration. Confidential Computing protection is provided through dedicated hardware and software configurations. Each user operates in a logically isolated environment, sharing the underlying hardware with other tenants. Data from physical resources is encrypted and kept secure during all phases of use (at rest, in transit, and in use), leveraging the Confidential Computing paradigm. 
 
 Depending on the resource pool required by each individual organization, the most suitable service can be selected from the four available types:
 
@@ -126,7 +127,7 @@ The services offer the following features:
 | FEATURE | DESCRIPTION |
 |----------|----------|
 | *High Availability (HA)* | Automatic VM failover in the event of a node failure when High Availability (HA) is enabled, ensuring service continuity and minimizing downtime. |
-| *Backups* | Scheduled full or incremental backups through integration with Proxmox Backup Server, enabling reliable data protection and recovery. |
+| *Backups* | Scheduled backups through the data protection tools integrated with the deployed virtualization platform. Proxmox-based configurations integrate with Proxmox Backup Server for full or incremental backups. |
 | *Templates* | Predefined operating system images (e.g., Ubuntu, Debian, CentOS, Windows Server) for rapid and standardized virtual machine deployment. |
 | *User Access* | Secure access through a web-based management interface and integrated console technologies (noVNC/SPICE). |
 | *Monitoring* | Real-time monitoring of performance metrics and resource utilization across virtual machines and infrastructure components. |
@@ -136,15 +137,14 @@ The services offer the following features:
 | *Audit Logging* | Comprehensive logging of user and system activities to support compliance, auditing, and troubleshooting requirements. |
 | *Provisioning* | Fully automated provisioning and lifecycle management through APIs or the web management interface. |
 
-The service architecture is built on a Proxmox cluster consisting of multiple physical nodes connected via a high-speed network.  
-Each node contributes CPU, memory, and storage resources to a shared resource pool managed by Proxmox VE.  
+The service architecture consists of clusters of physical nodes connected through a high-speed network. The virtualization platforms used are Proxmox VE and SUSE Virtualization integrated with Rancher Suite, according to the deployed configuration. Each node contributes CPU, memory, and storage resources, coordinated through the management capabilities of the selected platform.
 
 The main components of the service are:
 
 | COMPONENT | DESCRIPTION |
 |----------|----------|
-| *Hypervisor* | • Proxmox VE based on the KVM hypervisor for enterprise-grade virtual machine virtualization.<br>• Provides secure, high-performance, and fully isolated workloads. |
-| *Cluster Management* | • Centralized administration through Proxmox Cluster Manager.<br>• Quorum-based cluster consistency ensures high availability and coordinated operations across nodes. |
+| *Hypervisor* | • Proxmox VE, based on the KVM hypervisor.<br>• SUSE Virtualization, based on Kubernetes and KubeVirt, integrated with Rancher Suite.<br>• Isolated execution environments for virtual machine workloads. |
+| *Cluster Management* | • Centralized administration through Proxmox Cluster Manager for Proxmox VE environments and through SUSE Virtualization integrated with Rancher Suite for SUSE-based environments. |
 | *Storage Backend* | • Shared storage powered by Ceph.<br>• Delivers redundancy, scalability, and resilient data storage for virtual workloads. |
 | *Networking* | • Virtual networking based on Linux bridges and VLAN tagging.<br>• Optional SDN integration for advanced network segmentation and traffic management. |
 | *Management Interface* | • Web-based graphical interface and REST APIs for infrastructure management.<br>• Supports the complete VM lifecycle, including provisioning, modification, migration, snapshots, backup, restore, and decommissioning. |

@@ -35,7 +35,20 @@ stages:
     #upload to artifact
     - publish: $(System.DefaultWorkingDirectory)/$(latestVersion)
       artifact: latest
+    - script: |
+        echo "Test DNS"
+        getent hosts minio-api.leonardocloudeverywhere.com || true
 
+        echo "Test porta 443"
+        timeout 10 bash -c '</dev/tcp/minio-api.leonardocloudeverywhere.com/443' \
+          && echo "Porta raggiungibile" \
+          || echo "Timeout o connessione rifiutata"
+
+        echo "Test HTTPS"
+        curl -v --connect-timeout 10 \
+          https://minio-api.leonardocloudeverywhere.com/ \
+          -o /dev/null
+      displayName: Test connessione MinIO
 - template: templates/deploy/minio.yml@templates
   parameters:
     dependsOn: 'Prepare'
